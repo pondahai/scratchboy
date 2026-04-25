@@ -1,0 +1,1827 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.2 5c3e80d, 2017-08-06"
+   sodipodi:docname="menu.svg">
+  <defs
+     id="defs2">
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker3610"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="DotM">
+      <path
+         transform="scale(0.4) translate(7.4, 1)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         id="path3608" />
+    </marker>
+    <marker
+       inkscape:stockid="DotM"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="marker3204"
+       style="overflow:visible"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         id="path3202"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.4) translate(7.4, 1)" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker2810"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="DotM"
+       inkscape:collect="always">
+      <path
+         transform="scale(0.4) translate(7.4, 1)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         id="path2808" />
+    </marker>
+    <marker
+       inkscape:stockid="DotM"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="marker2302"
+       style="overflow:visible"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         id="path2300"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.4) translate(7.4, 1)" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker1926"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="DotM"
+       inkscape:collect="always">
+      <path
+         transform="scale(0.4) translate(7.4, 1)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         id="path1924" />
+    </marker>
+    <marker
+       inkscape:stockid="DotM"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="DotM"
+       style="overflow:visible"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         id="path1154"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.4) translate(7.4, 1)" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker4258"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="DotL">
+      <path
+         transform="scale(0.8) translate(7.4, 1)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         id="path4256" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker4158"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="DotL">
+      <path
+         transform="scale(0.8) translate(7.4, 1)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         id="path4156" />
+    </marker>
+    <marker
+       inkscape:stockid="DotL"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="marker3828"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path3826"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) translate(7.4, 1)" />
+    </marker>
+    <marker
+       inkscape:stockid="DotL"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="marker3740"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path3738"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) translate(7.4, 1)" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker3384"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="DotL">
+      <path
+         transform="scale(0.8) translate(7.4, 1)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         id="path3382" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker3332"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="DotL">
+      <path
+         transform="scale(0.8) translate(7.4, 1)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         id="path3330" />
+    </marker>
+    <marker
+       inkscape:stockid="DotL"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="marker3274"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path3272"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) translate(7.4, 1)" />
+    </marker>
+    <marker
+       inkscape:stockid="DotL"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="marker3234"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path3232"
+         d="M -2.5,-1.0 C -2.5,1.7600000 -4.7400000,4.0 -7.5,4.0 C -10.260000,4.0 -12.5,1.7600000 -12.5,-1.0 C -12.5,-3.7600000 -10.260000,-6.0 -7.5,-6.0 C -4.7400000,-6.0 -2.5,-3.7600000 -2.5,-1.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) translate(7.4, 1)" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.91978549"
+     inkscape:cx="475.98736"
+     inkscape:cy="892.3477"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     inkscape:window-width="1440"
+     inkscape:window-height="855"
+     inkscape:window-x="0"
+     inkscape:window-y="1"
+     inkscape:window-maximized="1"
+     inkscape:snap-global="false"
+     showguides="false">
+    <inkscape:grid
+       type="xygrid"
+       id="grid2437"
+       spacingx="5"
+       spacingy="5" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="opacity:0.9">
+    <path
+       sodipodi:nodetypes="cccccccccccccccccccccccccccccccccccccccccccccccccc"
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_01.png"
+       id="path1102"
+       d="m 36.969317,211.8736 -0.702799,0.0842 -0.491958,0.33176 -0.383956,0.58085 0.0083,0.57619 0.08681,0.50746 -0.366385,0.23978 -0.441317,-0.13126 -0.845428,0.24805 -0.566373,0.61857 -0.100375,0.63967 0.09257,0.67497 0.577687,0.56403 0.839281,0.30776 0.526066,-0.1447 0.394293,0.31058 -0.178801,0.49196 0.01033,0.60719 0.355015,0.58395 0.566375,0.36845 -0.04134,0.79117 -0.29714,-0.15813 -0.212905,1.55753 -0.804603,-0.12609 1.176671,2.31769 1.720826,-2.02366 -0.915189,0.0134 0.201539,-1.06143 -0.347266,-0.27337 0.08165,-0.94206 0.630968,-0.12093 0.568441,-0.46043 0.247015,-0.63046 -0.04186,-0.74207 0.444934,-0.46354 0.820105,0.11938 0.561887,-0.21124 0.47561,-0.54366 0.186284,-0.63351 -0.04234,-0.66047 -0.313297,-0.55128 -0.344115,-0.25025 -0.789947,-0.18821 -0.491142,0.0997 -0.544671,0.13901 0.223758,-0.71521 -0.223758,-1.02887 -0.372001,-0.35469 -0.370074,-0.21065 z"
+       style="fill:#f9f9f9;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:connector-curvature="0"
+       style="fill:#f9f9f9;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 53.589494,207.49223 -1.663981,2.06757 0.942578,0.008 -0.175183,1.15755 0.327628,0.14263 -0.176218,1.00562 -0.702799,0.0842 -0.491958,0.33176 -0.383956,0.58085 0.0083,0.57619 0.08681,0.50746 -0.366385,0.23978 -0.441317,-0.13126 -0.845428,0.24805 -0.566373,0.61857 -0.100375,0.63967 0.09257,0.67497 0.577687,0.56403 0.839281,0.30776 0.526066,-0.1447 0.394293,0.31058 -0.178801,0.49196 0.01033,0.60719 0.355015,0.58395 0.566375,0.36845 -0.04134,0.79117 -0.29714,-0.15813 -0.212905,1.55753 -0.804603,-0.12609 1.176671,2.31769 1.720826,-2.02366 -0.915189,0.0134 0.201539,-1.06143 -0.347266,-0.27337 0.08165,-0.94206 0.630968,-0.12093 0.568441,-0.46043 0.247015,-0.63046 -0.04186,-0.74207 0.444934,-0.46354 0.820105,0.11938 0.561887,-0.21124 0.47561,-0.54366 0.186284,-0.63351 -0.04234,-0.66047 -0.313297,-0.55128 -0.344115,-0.25025 -0.789947,-0.18821 -0.491142,0.0997 -0.544671,0.13901 0.223758,-0.71521 -0.223758,-1.02887 -0.742075,-0.56534 0.129194,-0.90021 0.327628,0.14418 0.15141,-1.54047 0.847495,0.11162 z"
+       id="path1100"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_02.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       sodipodi:nodetypes="cccccccccccccccccccccccccccccccccccccccccccccccccccccccccc" />
+    <path
+       style="fill:#f9f9f9;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 105.80388,211.22585 -0.81856,0.29921 -0.43615,0.49661 -0.13384,0.72605 -0.0227,0.68161 -1.07125,-0.11317 -0.83199,0.43925 -0.46767,1.00201 0.24443,1.0697 0.96531,0.79737 -0.50229,3.85816 -2.48047,1.6862 0.36845,3.70315 3.0794,1.50894 3.07475,-1.988 -0.10801,-3.68711 -3.00136,-1.19321 0.33073,-2.53731 0.43615,0.0786 0.39118,0.43563 0.59273,0.40618 0.99633,-0.0641 0.8356,-0.59687 0.18449,-1.07435 -0.0751,-0.73189 0.47484,-0.0753 0.61414,0.11729 v -2.8724 l -0.69632,0.0472 -0.52879,0.12856 0.28997,-0.96466 -0.19141,-0.74414 -0.48265,-0.6196 z"
+       id="path1157"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccccccccccccccccccccccccccccc"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#f9f9f9;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 69.464493,207.49223 -1.66398,2.06757 0.942578,0.008 -0.175183,1.15755 0.327628,0.14263 -0.176218,1.00562 -0.702799,0.0842 -0.491959,0.33177 -0.383955,0.58084 0.0083,0.57619 0.08682,0.50746 -0.366384,0.23978 -0.441317,-0.13125 -0.845429,0.24804 -0.566372,0.61857 -0.0078,1.31465 0.793234,0.67179 0.623734,0.19999 0.526066,-0.14469 0.394292,0.31057 -0.1788,0.49196 0.01033,0.6072 0.355015,0.58394 0.566375,0.36845 -0.04134,0.79117 -0.29714,-0.15813 -0.212905,1.55753 -0.804604,-0.12609 1.176671,2.3177 1.720826,-2.02366 -0.915188,0.0134 0.201538,-1.06143 -0.347265,-0.27337 0.08165,-0.94206 0.630967,-0.12092 0.568442,-0.46044 0.247015,-0.63045 -0.04186,-0.74208 0.444934,-0.46353 0.820105,0.11937 0.495578,-0.29766 v -2.42104 l -0.397391,-0.25218 -0.855245,0.032 -0.544671,0.13901 0.223758,-0.7152 -0.223758,-1.02888 -0.742074,-0.56534 0.129193,-0.9002 0.327629,0.14417 0.15141,-1.54047 0.847495,0.11162 z"
+       id="path1137"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:connector-curvature="0" />
+    <rect
+       y="190.18188"
+       x="100.37888"
+       height="8.5731125"
+       width="8.349473"
+       id="rect1095"
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_right.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <rect
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       y="4.6666656"
+       x="50"
+       height="80"
+       width="120"
+       id="rect3200"
+       style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02856958;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02856958;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect1195"
+       width="120"
+       height="80"
+       x="50"
+       y="99.666664"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="path1165"
+       cx="71.108231"
+       cy="138.23726"
+       rx="2.4805198"
+       ry="2.4288421"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       ry="2.4288421"
+       rx="2.4805198"
+       cy="142.68152"
+       cx="66.560608"
+       id="ellipse1167"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="ellipse1169"
+       cx="75.862556"
+       cy="142.78487"
+       rx="2.4805198"
+       ry="2.4288421"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       ry="2.4288421"
+       rx="2.4805198"
+       cy="147.43584"
+       cx="71.004875"
+       id="ellipse1171"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="ellipse1173"
+       cx="75.242432"
+       cy="160.25186"
+       rx="2.4805198"
+       ry="2.4288421"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       ry="2.4288421"
+       rx="2.4805198"
+       cy="139.78758"
+       cx="146.35066"
+       id="ellipse1175"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="ellipse1177"
+       cx="141.80304"
+       cy="144.12849"
+       rx="2.4805198"
+       ry="2.4288421"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       ry="2.4288421"
+       rx="2.4805198"
+       cy="144.33521"
+       cx="150.27815"
+       id="ellipse1179"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="ellipse1181"
+       cx="145.93724"
+       cy="148.57275"
+       rx="2.4805198"
+       ry="2.4288421"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       ry="2.4288421"
+       rx="2.4805198"
+       cy="161.90555"
+       cx="141.18291"
+       id="ellipse1183"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <g
+       id="g1209"
+       transform="translate(37.092047,-84.047082)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png">
+      <path
+         sodipodi:nodetypes="ccccccc"
+         inkscape:connector-curvature="0"
+         id="path1197"
+         d="m 47.467413,202.17479 0.03654,3.32528 1.753992,-0.29233 1.900158,2.04632 -0.146164,-7.60063 -1.717452,2.33866 z"
+         style="fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path1199"
+         d="m 52.108184,201.80938 c 0.969925,1.0291 0.912184,1.70773 0.07308,2.5579"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path1201"
+         d="m 52.656306,200.53043 c 2.496163,0.75058 1.625233,5.25385 0.255788,5.29851"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+      <path
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path1203"
+         d="m 53.533304,199.47072 c 3.367594,2.22011 2.192973,6.07875 0.146163,8.03913"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    </g>
+    <g
+       transform="translate(37.517859,-54.839288)"
+       id="g1219"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png">
+      <path
+         style="fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="m 47.467413,202.17479 0.03654,3.32528 1.753992,-0.29233 1.900158,2.04632 -0.146164,-7.60063 -1.717452,2.33866 z"
+         id="path1211"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="ccccccc" />
+      <path
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         d="m 52.108184,201.80938 c 0.969925,1.0291 0.912184,1.70773 0.07308,2.5579"
+         id="path1213"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cc" />
+    </g>
+    <path
+       style="fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 83.924245,166.73212 -0.103354,4.03084 5.374457,0.10336 0.206711,-4.1342 1.653681,0.10335 -4.1342,-4.85768 -1.860391,1.75703 0.516776,-1.34361 -1.860388,-0.10336 -0.206711,2.0671 -1.860389,2.0671 z"
+       id="path1221"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker2302);marker-end:url(#marker2302)"
+       d="m 70.838453,150.41651 -0.04029,2.44548 11.265693,0.10335 -0.103354,-3.30736 2.222204,-0.0308"
+       id="path1234"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccc"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <path
+       sodipodi:nodetypes="ccccc"
+       inkscape:connector-curvature="0"
+       id="path1564"
+       d="m 70.829694,135.40901 -0.03153,-3.0113 10.687422,0.10335 0.115655,-12.53728 2.285268,-0.0623"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker2810);marker-end:url(#marker2810)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <ellipse
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       ry="2.4288421"
+       rx="2.4805198"
+       cy="42.937035"
+       cx="71.108231"
+       id="ellipse3176"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <ellipse
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="ellipse3178"
+       cx="66.560608"
+       cy="47.381294"
+       rx="2.4805198"
+       ry="2.4288421"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <ellipse
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       ry="2.4288421"
+       rx="2.4805198"
+       cy="47.484642"
+       cx="75.862556"
+       id="ellipse3180"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <ellipse
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="ellipse3182"
+       cx="71.004875"
+       cy="52.135616"
+       rx="2.4805198"
+       ry="2.4288421"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <ellipse
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       ry="2.4288421"
+       rx="2.4805198"
+       cy="64.951653"
+       cx="75.242432"
+       id="ellipse3184"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <ellipse
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="ellipse3186"
+       cx="146.35066"
+       cy="44.487358"
+       rx="2.4805198"
+       ry="2.4288421"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <ellipse
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       ry="2.4288421"
+       rx="2.4805198"
+       cy="48.828274"
+       cx="141.80304"
+       id="ellipse3188"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <ellipse
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="ellipse3190"
+       cx="150.27815"
+       cy="49.034985"
+       rx="2.4805198"
+       ry="2.4288421"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <ellipse
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       ry="2.4288421"
+       rx="2.4805198"
+       cy="53.272533"
+       cx="145.93724"
+       id="ellipse3192"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <ellipse
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="ellipse3194"
+       cx="141.18291"
+       cy="66.605347"
+       rx="2.4805198"
+       ry="2.4288421"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:connector-curvature="0"
+       id="path3218"
+       d="m 83.924245,71.431892 -0.103354,4.030843 5.374457,0.10336 0.206711,-4.134203 1.653681,0.10335 -4.1342,-4.85768 -1.860391,1.75703 0.516776,-1.34361 -1.860388,-0.10336 -0.206711,2.0671 -1.860389,2.0671 z"
+       style="fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect3452"
+       width="6.0979443"
+       height="7.0281391"
+       x="133.93887"
+       y="39.793186"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       transform="rotate(2.0519164)"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <rect
+       y="27.082975"
+       x="145.23782"
+       height="7.0281391"
+       width="6.0979443"
+       id="rect3454"
+       style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       transform="rotate(2.8092299)"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <rect
+       style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect3456"
+       width="6.0979443"
+       height="7.0281391"
+       x="144.71312"
+       y="50.539341"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       transform="rotate(2.3285634)"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <rect
+       y="38.662807"
+       x="155.3266"
+       height="7.0281391"
+       width="6.0979443"
+       id="rect3458"
+       style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       transform="rotate(2.3285634)"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <path
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png"
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       sodipodi:nodetypes="ccc"
+       inkscape:connector-curvature="0"
+       id="path942"
+       d="m 74.877198,163.25595 -0.153601,6.37092 c 0,0 5.79144,-0.0796 8.446219,-0.12718"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#DotM);marker-end:url(#DotM)" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker1926);marker-end:url(#marker1926)"
+       d="m 141.1798,164.92657 -0.0625,4.98412 -5.5121,-0.15871"
+       id="path2770"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccc"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker3204);marker-end:url(#marker3204)"
+       d="m 75.053298,67.834922 -0.329701,6.541903 c 0,0 5.809992,-0.0796 8.464771,-0.12718"
+       id="path3734"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccc"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png" />
+    <path
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       sodipodi:nodetypes="ccc"
+       inkscape:connector-curvature="0"
+       id="path3736"
+       d="m 141.15089,69.516022 -0.0336,5.144623 -5.56218,-0.12718"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;marker-start:url(#marker3610);marker-end:url(#marker3610)" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 138.52223,44.781689 2.19925,2.914989"
+       id="path4148"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 143.3915,41.188328 2.15903,2.207479"
+       id="path4150"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 153.62744,44.941781 -2.26696,2.679443"
+       id="path4152"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 148.6331,56.625051 -1.79986,-2.137524"
+       id="path4154"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <g
+       id="g4428"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       transform="translate(0,-42.333335)">
+      <g
+         style="stroke:#000000;stroke-opacity:0.23404254"
+         id="g4413">
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.23404254"
+           d="m 62.928533,159.67394 -1.659985,48.29049 0.603631,1.35817 1.056354,0.75454 88.733757,3.31997 1.35817,-0.60363 0.90544,-1.35817 1.62226,-48.10185 z"
+           id="path4386"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccccccccc" />
+        <g
+           id="g4440"
+           transform="rotate(-0.78481207,109.33267,166.01207)">
+          <path
+             sodipodi:nodetypes="cc"
+             inkscape:connector-curvature="0"
+             id="path4388"
+             d="m 62.626718,167.21933 92.506452,4.67814"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:0;stroke-opacity:0.23404254" />
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:2.64999986;stroke-opacity:0.23404254"
+             d="m 62.777626,166.16298 92.506454,4.67814"
+             id="path4390"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="cc" />
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:0;stroke-opacity:0.23404254"
+             d="m 62.890807,165.25753 92.506453,4.67814"
+             id="path4392"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="cc" />
+          <path
+             sodipodi:nodetypes="cc"
+             inkscape:connector-curvature="0"
+             id="path4394"
+             d="m 63.041715,164.20118 92.506455,4.67814"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:2.64999986;stroke-opacity:0.23404254" />
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:0;stroke-opacity:0.23404254"
+             d="m 63.117168,163.14482 92.506452,4.67814"
+             id="path4396"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="cc" />
+          <path
+             sodipodi:nodetypes="cc"
+             inkscape:connector-curvature="0"
+             id="path4398"
+             d="m 63.268076,162.08847 92.506454,4.67814"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:2.64999986;stroke-opacity:0.23404254" />
+          <path
+             sodipodi:nodetypes="cc"
+             inkscape:connector-curvature="0"
+             id="path4400"
+             d="m 63.381257,161.18302 92.506453,4.67814"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:0;stroke-opacity:0.23404254" />
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:2.64999986;stroke-opacity:0.23404254"
+             d="m 63.532165,160.12667 92.506455,4.67814"
+             id="path4402"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="cc" />
+        </g>
+      </g>
+      <path
+         sodipodi:nodetypes="ccccc"
+         inkscape:connector-curvature="0"
+         id="path4415"
+         d="m 83.980162,174.46787 -1.21162,31.05838 51.655298,1.67807 1.02501,-30.50567 z"
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.26595746" />
+    </g>
+    <g
+       id="g4466"
+       transform="translate(0,-137.58335)"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <g
+         id="g4462"
+         style="stroke:#000000;stroke-opacity:0.23404254">
+        <path
+           sodipodi:nodetypes="ccccccccc"
+           inkscape:connector-curvature="0"
+           id="path4442"
+           d="m 62.928533,159.67394 -1.659985,48.29049 0.603631,1.35817 1.056354,0.75454 88.733757,3.31997 1.35817,-0.60363 0.90544,-1.35817 1.62226,-48.10185 z"
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.23404254" />
+        <g
+           transform="rotate(-0.78481207,109.33267,166.01207)"
+           id="g4460">
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:0;stroke-opacity:0.23404254"
+             d="m 62.626718,167.21933 92.506452,4.67814"
+             id="path4444"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="cc" />
+          <path
+             sodipodi:nodetypes="cc"
+             inkscape:connector-curvature="0"
+             id="path4446"
+             d="m 62.777626,166.16298 92.506454,4.67814"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:2.64999986;stroke-opacity:0.23404254" />
+          <path
+             sodipodi:nodetypes="cc"
+             inkscape:connector-curvature="0"
+             id="path4448"
+             d="m 62.890807,165.25753 92.506453,4.67814"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:0;stroke-opacity:0.23404254" />
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:2.64999986;stroke-opacity:0.23404254"
+             d="m 63.041715,164.20118 92.506455,4.67814"
+             id="path4450"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="cc" />
+          <path
+             sodipodi:nodetypes="cc"
+             inkscape:connector-curvature="0"
+             id="path4452"
+             d="m 63.117168,163.14482 92.506452,4.67814"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:0;stroke-opacity:0.23404254" />
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:2.64999986;stroke-opacity:0.23404254"
+             d="m 63.268076,162.08847 92.506454,4.67814"
+             id="path4454"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="cc" />
+          <path
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:0;stroke-opacity:0.23404254"
+             d="m 63.381257,161.18302 92.506453,4.67814"
+             id="path4456"
+             inkscape:connector-curvature="0"
+             sodipodi:nodetypes="cc" />
+          <path
+             sodipodi:nodetypes="cc"
+             inkscape:connector-curvature="0"
+             id="path4458"
+             d="m 63.532165,160.12667 92.506455,4.67814"
+             style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:3.17999985, 3.17999985;stroke-dashoffset:2.64999986;stroke-opacity:0.23404254" />
+        </g>
+      </g>
+      <path
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.26595746"
+         d="m 83.980162,174.46787 -1.21162,31.05838 51.655298,1.67807 1.02501,-30.50567 z"
+         id="path4464"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="ccccc" />
+    </g>
+    <g
+       id="g1232"
+       transform="translate(30.530846,-37.600653)"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png">
+      <path
+         inkscape:connector-curvature="0"
+         id="path1223"
+         d="m 110.07305,241.29166 5.68453,0.10336 -0.9302,9.19859 -5.68452,-0.10336 z"
+         style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1225"
+         d="m 115.75758,241.39502 -3.92749,1.44697 -1.1369,9.19859 4.13419,-1.44697 z"
+         style="fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1227"
+         d="m 103.14827,247.07954 v 2.0671 l 4.96104,-1.44697 -0.93019,1.34361 3.61742,-3.204 -3.51407,-1.75704 1.03355,1.13691 z"
+         style="fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    </g>
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#ffffff;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 86.355606,165.58473 -1.840254,0.27264 1.022363,1.77209 0.340789,-0.74973 0.971244,0.51118 0.494144,0.52822 0.06815,0.61341 -0.596379,0.78382 -0.732691,0.63046 1.277951,-0.32375 0.528222,-0.51118 0.30671,-0.90309 -0.153355,-0.81789 -0.732693,-0.68158 -1.226837,-0.44302 z"
+       id="path2461"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccccccccccc"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <g
+       id="g2491"
+       transform="matrix(0.81,0,0,0.81,38.008304,-23.592664)"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <ellipse
+         ry="4.5324764"
+         rx="4.6347132"
+         cy="238.14597"
+         cx="115.32256"
+         id="path2463"
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.37255442;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="rect2476"
+         d="m 113.68157,235.28717 -1.08469,0.93069 1.61592,1.88257 -2.00297,1.71928 0.84387,0.9834 2.00298,-1.71927 1.73633,2.02313 1.08469,-0.9307 -1.73633,-2.02313 2.15749,-1.85156 -0.84388,-0.98341 -2.15749,1.85157 z"
+         style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    </g>
+    <g
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       transform="matrix(0.81,0,0,0.81,38.008304,-118.84267)"
+       id="g2503">
+      <ellipse
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.37255442;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="ellipse2499"
+         cx="115.32256"
+         cy="238.14597"
+         rx="4.6347132"
+         ry="4.5324764" />
+      <path
+         style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 113.68157,235.28717 -1.08469,0.93069 1.61592,1.88257 -2.00297,1.71928 0.84387,0.9834 2.00298,-1.71927 1.73633,2.02313 1.08469,-0.9307 -1.73633,-2.02313 2.15749,-1.85156 -0.84388,-0.98341 -2.15749,1.85157 z"
+         id="path2501"
+         inkscape:connector-curvature="0" />
+    </g>
+    <rect
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       y="113.57883"
+       x="98.191963"
+       height="43.090096"
+       width="8.1327906"
+       id="rect926"
+       style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png" />
+    <g
+       id="g1048"
+       transform="matrix(0.512,0,0,0.512,28.203419,70.208442)" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left.png"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 67.989363,220.35945 0.641272,0.40808 -0.219679,1.19356 0.680137,-0.0194 -1.127085,1.34084 -0.777299,-1.5546 0.602407,0.13602 z"
+       id="path1093"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccc" />
+    <g
+       id="g1134"
+       transform="translate(0.01863721,-41.461374)"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_right.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         inkscape:export-ydpi="300"
+         inkscape:export-xdpi="300"
+         inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_right.png"
+         inkscape:connector-curvature="0"
+         id="path1099"
+         d="m 101.59304,234.70524 0.19767,3.99308 3.42641,-0.55349 -0.0132,-0.85661 0.15814,0.21086 -0.15814,0.64575 v 0.75117 l 0.46124,0.59303 0.79071,0.34264 0.64575,-0.0132 0.72482,-0.38218 0.31628,-0.63257 0.21086,-0.52714 -0.14497,-0.65892 -0.50078,-0.56668 -0.52714,-0.3031 -0.59303,-0.0395 -0.48761,0.19768 -0.18449,0.14496 -0.71164,-0.59303 -0.0791,-2.41167 -3.54502,0.50079 z"
+         style="fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+      <g
+         inkscape:export-ydpi="300"
+         inkscape:export-xdpi="300"
+         inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_right.png"
+         transform="matrix(0.5,0,0,0.5,52.933205,115.96952)"
+         id="g1091">
+        <ellipse
+           style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+           id="ellipse1054"
+           cx="107.65347"
+           cy="244.51468"
+           rx="2.4805198"
+           ry="2.4288421"
+           inkscape:export-xdpi="300"
+           inkscape:export-ydpi="300"
+           inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png" />
+        <path
+           style="fill:#b3b3b3;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 98.020484,237.74645 5.751496,-0.83282 0.1491,6.78395 -5.6024,0.83282 z"
+           id="path1056"
+           inkscape:connector-curvature="0"
+           sodipodi:nodetypes="ccccc"
+           inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+           inkscape:export-xdpi="300"
+           inkscape:export-ydpi="300" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 98.866102,239.27736 4.100188,-0.67094"
+           id="path1058"
+           inkscape:connector-curvature="0"
+           inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+           inkscape:export-xdpi="300"
+           inkscape:export-ydpi="300" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 99.0152,240.54469 3.87654,-0.74549"
+           id="path1060"
+           inkscape:connector-curvature="0"
+           inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+           inkscape:export-xdpi="300"
+           inkscape:export-ydpi="300" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 99.238847,241.66292 3.876543,-0.67094"
+           id="path1062"
+           inkscape:connector-curvature="0"
+           inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+           inkscape:export-xdpi="300"
+           inkscape:export-ydpi="300" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+           d="m 99.164298,242.78115 3.727442,-0.67094"
+           id="path1064"
+           inkscape:connector-curvature="0"
+           inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+           inkscape:export-xdpi="300"
+           inkscape:export-ydpi="300" />
+        <path
+           style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+           d="m 103.92108,241.31201 1.86372,1.56553"
+           id="path1066"
+           inkscape:connector-curvature="0"
+           inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+           inkscape:export-xdpi="300"
+           inkscape:export-ydpi="300" />
+      </g>
+    </g>
+    <rect
+       style="opacity:1;fill:none;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect1093"
+       width="8.349473"
+       height="8.5731125"
+       x="65.45388"
+       y="190.18188"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       sodipodi:nodetypes="cccccccccccccccccccccccccccccccccccccc"
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:connector-curvature="0"
+       id="path1097"
+       d="m 66.477047,191.84877 1.165381,1.70059 -0.889354,0.46052 0.768052,0.38155 0.554789,0.27203 -0.03869,0.36148 0.37352,0.84795 -0.226295,0.16041 -0.434322,-0.31395 -0.4091,-0.18364 -0.737997,0.008 -0.593032,0.39536 -0.314024,0.55669 -0.05271,0.57985 0.106754,0.55935 0.384437,0.49493 0.781665,0.30405 0.71164,-0.10543 0.510375,-0.28993 0.289928,-0.42171 0.150421,-0.45578 -0.03954,-0.47443 0.242968,-0.16744 0.896119,1.44406 0.224973,0.19092 2.422691,-0.40236 0.321943,-0.3965 0.02635,-0.94885 -0.332438,-0.92114 -1.181844,-1.07251 -0.565857,-0.40876 -0.448069,-0.0263 -0.325329,0.14497 -0.487706,-0.002 0.127528,-1.57139 -0.691119,0.38629 -1.481376,-2.36053 z"
+       style="opacity:0.9;fill:#f2f2f2;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="ccccccccccccccccccccccc"
+       inkscape:connector-curvature="0"
+       id="path1028"
+       d="m 68.507636,195.41124 1.027605,1.81709 0.203664,0.27464 0.239609,0.19714 0.422034,0.13426 1.684827,-0.32382 0.130785,-0.14446 0.07535,-0.18351 0.02642,-0.29564 -0.02649,-0.52734 -0.187305,-0.51483 -0.133417,-0.21793 -0.169429,-0.20945 -0.161615,-0.14447 -1.075985,-0.9643 -0.06719,-0.0307 -0.113802,-0.0316 -0.539146,0.058 -0.969158,0.21887 -0.397719,0.27306 -0.03083,0.17605 -0.006,0.14862 z"
+       style="opacity:0.9;fill:#999999;fill-rule:evenodd;stroke:#000000;stroke-width:0.12;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       sodipodi:nodetypes="cccccccc"
+       inkscape:connector-curvature="0"
+       id="path1036"
+       d="m 67.313961,191.10626 -0.431008,0.62609 1.214711,2.01776 -0.633714,0.24773 1.561187,0.79427 0.108534,-1.73469 -0.501465,0.36045 z"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <ellipse
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       ry="1.214421"
+       rx="1.2402599"
+       cy="196.96996"
+       cx="67.109734"
+       id="ellipse1050"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.01322917;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 68.180583,196.49755 0.606211,-0.44807"
+       id="path1052"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.12;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 72.325508,196.93673 -0.163081,0.20385 -0.142693,0.0611 -1.263861,0.28539 -0.305774,0.0408 -0.387312,-0.12231 -0.326158,-0.42808 -0.917318,-1.44732 -0.344287,-0.517"
+       id="path1071"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.12;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 69.469611,194.50866 0.511707,0.6054 0.06486,-0.007 0.180178,-0.0433 0.0072,-0.0577 -0.02883,-0.14414 -0.07207,-0.22343 -0.09369,-0.12973 -0.108106,-0.10089 -0.07928,-0.0433 -0.151349,-0.0433 -0.100899,0.0216 -0.06487,0.0505 -0.02883,0.0504 z"
+       id="path1073"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.12;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 69.267811,194.47263 0.627021,0.78557 0.08649,0.0433 0.172972,-0.0433 0.324321,0.46126 0.15135,-0.0433 -0.331529,-0.46126 0.136936,-0.0361 0.01442,-0.12252 -0.04325,-0.11531 -0.461255,-0.59099"
+       id="path1075"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccccccccc"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:connector-curvature="0"
+       id="path1077"
+       d="m 70.196071,197.69773 c -0.240162,-0.0824 -0.371284,-0.1847 -0.532505,-0.41562 -0.152522,-0.21847 -1.09265,-1.88965 -1.106289,-1.96655 -0.01484,-0.0837 0.07596,0.0501 0.671457,0.98893 0.25341,0.39952 0.534929,0.82341 0.625599,0.94197 l 0.164857,0.21556 0.212037,0.0686 c 0.211711,0.0685 0.212312,0.0685 0.391789,0.0434 0.242102,-0.0339 1.358054,-0.28624 1.479291,-0.33451 0.07309,-0.0291 0.09683,-0.0321 0.09683,-0.0121 0,0.0395 -0.08463,0.15625 -0.142692,0.19689 -0.03341,0.0234 -0.317733,0.0859 -0.825588,0.18161 -0.426045,0.0803 -0.788384,0.14913 -0.805204,0.15302 -0.01683,0.004 -0.120126,-0.0236 -0.229579,-0.0612 z"
+       style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 69.553198,195.56175 0.410805,0.29549 0.288288,0.37477 0.144142,0.47567 -0.07207,0.37477 -0.05766,-0.38918 -0.115313,-0.4036 -0.345943,-0.44684 z"
+       id="path1063"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccccccc"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 70.689965,196.09444 0.317114,-0.0721 0.100899,0.0721 0.07207,0.15856 0.04324,0.14414 -0.374769,0.0577 0.01442,-0.15856 -0.08649,-0.0865 z"
+       id="path1065"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 70.968783,196.70035 0.265126,-0.0559 0.04324,0.17297 -0.265127,0.0559 z"
+       id="path1067"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccc"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 71.362946,195.20121 0.332289,0.43449 0.218541,0.26301 0.144219,0.35834 -0.03244,0.57326 0.06203,0.0188 0.0097,-0.61406 -0.136359,-0.35416 -0.209234,-0.27759 z"
+       id="path1069"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccccc"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_key_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       sodipodi:nodetypes="cccccccccccccccc"
+       inkscape:connector-curvature="0"
+       id="path1079"
+       d="m 86.355606,70.334682 -1.840254,0.27264 1.022363,1.77209 0.340789,-0.74973 0.971244,0.51118 0.494144,0.52822 0.06815,0.61341 -0.596379,0.783823 -0.732691,0.63046 1.277951,-0.32375 0.528222,-0.51118 0.30671,-0.903093 -0.153355,-0.81789 -0.732693,-0.68158 -1.226837,-0.44302 z"
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#ffffff;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="cccccccc"
+       inkscape:connector-curvature="0"
+       id="path1131"
+       d="m 69.495373,210.86533 -0.64128,-0.40808 0.156446,-1.17775 -0.68014,0.0194 1.12708,-1.34084 0.7773,1.5546 -0.6024,-0.13602 z"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 68.955684,212.45253 0.223591,-1.92289"
+       id="path1133"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 68.284907,220.77014 0.178874,-2.10176"
+       id="path1135"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#808080;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 103.01688,220.88736 -2.15021,1.39131 0.25297,3.28853 2.52965,1.13834 2.59289,-1.70751 -0.0632,-2.84586 z"
+       id="path1143"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 104.07525,221.39011 -2.16215,1.52652 0.0671,3.04083 0.80493,0.40249 -0.0447,-3.08558 2.13979,-1.52649 z"
+       id="path1147"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 101.01873,223.34145 0.89437,0.42481 0.0224,0.96144 -0.89437,-0.46952 z"
+       id="path1149"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       sodipodi:nodetypes="ccccc" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 103.65712,215.85112 -0.38011,5.05316"
+       id="path1155"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 100.92991,222.38934 0.98025,0.50591"
+       id="path1159"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 102.7481,223.30634 0.917,0.42688 0.85376,-0.34783"
+       id="path1161"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 105.35681,222.7846 0.79051,-0.61661"
+       id="path1163"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 103.6651,223.76483 0.0158,0.63241"
+       id="path1166"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 103.68091,225.45653 v 1.29645"
+       id="path1168"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <g
+       id="g1196"
+       transform="matrix(0.5,0,0,0.5,33.139381,123.07395)"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.04999999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 259.62891,961.80664 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.58985 4.6875964,4.5899378 0 0 0 4.6875,-4.58985 4.6875964,4.5899378 0 0 0 -4.6875,-4.58984 z m -8.59375,8.39844 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.5918 4.6875964,4.5899378 0 0 0 4.6875,-4.5918 4.6875964,4.5899378 0 0 0 -4.6875,-4.58984 z m 17.57812,0.19531 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.5918 4.6875964,4.5899378 0 0 0 2.85547,-0.96289 v -7.26562 a 4.6875964,4.5899378 0 0 0 -2.85547,-0.95313 z m -9.17969,8.79102 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,-4.58984 4.6875964,4.5899378 0 0 0 -4.6875,-4.58984 z"
+         transform="matrix(0.52916667,0,0,0.52916667,-66.278762,-330.8146)"
+         id="ellipse1184"
+         inkscape:connector-curvature="0" />
+    </g>
+    <g
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       transform="matrix(0.5,0,0,0.5,70.38976,122.44789)"
+       id="g1204">
+      <path
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.04999999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 400.41797,959.44141 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,-4.58984 4.6875964,4.5899378 0 0 0 -4.6875,-4.58984 z m -8.59375,8.39843 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58985 4.6875964,4.5899378 0 0 0 4.6875,4.59179 4.6875964,4.5899378 0 0 0 4.6875,-4.59179 4.6875964,4.5899378 0 0 0 -4.6875,-4.58985 z m 17.57812,0.19532 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.5918 4.6875964,4.5899378 0 0 0 0.46094,-0.0254 v -9.12891 a 4.6875964,4.5899378 0 0 0 -0.46094,-0.0273 z m -9.17968,8.79101 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58985 4.6875964,4.5899378 0 0 0 4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,-4.58984 4.6875964,4.5899378 0 0 0 -4.6875,-4.58985 z"
+         transform="matrix(0.52916667,0,0,0.52916667,-140.77952,-329.56248)"
+         id="path1202"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 101.49199,221.94849 3.02626,1.2451 0.0346,0.77817 0.0346,2.14431 0.91652,-0.63984 -0.12105,-2.74955 -3.04355,-1.29697 z"
+       id="path1059"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccc"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 102.76275,224.10165 0.89437,0.33538 2.49754,-1.27513 0.0447,1.00616 -2.51989,1.20806 -0.87201,-0.35774 z"
+       id="path1151"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right.png"
+       sodipodi:nodetypes="ccccccccccccccccccccccccccccccccc"
+       inkscape:connector-curvature="0"
+       id="path1061"
+       d="m 121.67887,211.22585 -0.81855,0.2992 -0.43615,0.49661 -0.13384,0.72606 -0.0227,0.68161 -1.07125,-0.11317 -0.83199,0.43925 -0.46768,1.002 0.24443,1.06971 0.84427,0.60714 1.10853,0.19631 0.0677,0.82595 0.14217,0.59729 0.39119,0.43564 0.59273,0.40617 0.99632,-0.0641 0.83561,-0.59686 0.18448,-1.07435 -0.0751,-0.73189 0.47484,-0.0753 0.61414,0.11729 0.73529,-0.18487 0.38861,-0.43271 0.23331,-0.71242 -0.13264,-0.86905 -0.65275,-0.55004 -0.65401,-0.17262 -0.58948,0.0308 -0.55344,0.19431 0.28997,-0.96466 -0.19141,-0.74414 -0.48266,-0.6196 z"
+       style="fill:#f9f9f9;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <g
+       id="g1088"
+       transform="matrix(0.5,0,0,0.5,86.26476,122.44789)"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_right.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         id="path1086"
+         transform="matrix(0.52916667,0,0,0.52916667,-140.77952,-329.56248)"
+         d="m 400.41797,959.44141 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,-4.58984 4.6875964,4.5899378 0 0 0 -4.6875,-4.58984 z m -8.59375,8.39843 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58985 4.6875964,4.5899378 0 0 0 4.6875,4.59179 4.6875964,4.5899378 0 0 0 4.6875,-4.59179 4.6875964,4.5899378 0 0 0 -4.6875,-4.58985 z m 17.57812,0.19532 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.5918 4.6875964,4.5899378 0 0 0 0.46094,-0.0254 v -9.12891 a 4.6875964,4.5899378 0 0 0 -0.46094,-0.0273 z m -9.17968,8.79101 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58985 4.6875964,4.5899378 0 0 0 4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,-4.58984 4.6875964,4.5899378 0 0 0 -4.6875,-4.58985 z"
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.04999999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+      <path
+         inkscape:connector-curvature="0"
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 75.822802,182.65186 c -1.369913,3e-5 -2.48044,1.08742 -2.480469,2.42879 -5.52e-4,1.34177 1.110145,2.42979 2.480469,2.42982 1.370324,-3e-5 2.481021,-1.08805 2.480469,-2.42982 -2.9e-5,-1.34137 -1.110556,-2.42876 -2.480469,-2.42879 z"
+         id="path1118"
+         sodipodi:nodetypes="ccccc" />
+    </g>
+    <g
+       id="g1072"
+       transform="matrix(0.5,0,0,0.5,27.825443,86.001019)"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_02.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         id="ellipse1066"
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 52.318731,263.85257 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.48052,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,2.42884 z m 4.857681,-4.65097 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.480519,-2.42884 2.4805198,2.4288421 0 0 1 2.480519,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,2.42884 z m -9.301952,-0.10336 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.48052,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,-2.42885 2.4805198,2.4288421 0 0 1 2.48052,2.42885 z m 4.547626,-4.44426 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.480519,-2.42884 2.4805198,2.4288421 0 0 1 2.480519,-2.42885 2.4805198,2.4288421 0 0 1 2.48052,2.42885 z"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       sodipodi:nodetypes="cccccccc"
+       inkscape:connector-curvature="0"
+       id="path1080"
+       d="m 52.114363,220.35945 0.641272,0.40808 -0.219679,1.19356 0.680137,-0.0194 -1.127085,1.34084 -0.777299,-1.5546 0.602407,0.13602 z"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_02.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_02.png"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 53.620373,210.86533 -0.64128,-0.40808 0.156446,-1.17775 -0.68014,0.0194 1.12708,-1.34084 0.7773,1.5546 -0.6024,-0.13602 z"
+       id="path1082"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccc" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_02.png"
+       inkscape:connector-curvature="0"
+       id="path1084"
+       d="m 53.080684,212.45253 0.223591,-1.92289"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_02.png"
+       inkscape:connector-curvature="0"
+       id="path1087"
+       d="m 52.409907,220.77014 0.178874,-2.10176"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <g
+       transform="matrix(0.5,0,0,0.5,11.958661,86.027519)"
+       id="g1092"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_01.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         inkscape:connector-curvature="0"
+         d="m 52.318731,263.85257 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.48052,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,2.42884 z m 4.857681,-4.65097 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.480519,-2.42884 2.4805198,2.4288421 0 0 1 2.480519,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,2.42884 z m -9.301952,-0.10336 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.48052,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,-2.42885 2.4805198,2.4288421 0 0 1 2.48052,2.42885 z m 4.547626,-4.44426 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.480519,-2.42884 2.4805198,2.4288421 0 0 1 2.480519,-2.42885 2.4805198,2.4288421 0 0 1 2.48052,2.42885 z"
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="path1089" />
+    </g>
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_01.png"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 36.239363,220.35945 0.641272,0.40808 -0.219679,1.19356 0.680137,-0.0194 -1.127085,1.34084 -0.777299,-1.5546 0.602407,0.13602 z"
+       id="path1094"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccc" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 36.534907,220.77014 0.178874,-2.10176"
+       id="path1096"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_01.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccccccccccccc"
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last.png"
+       id="path1104"
+       d="m 53.589494,228.6589 -1.663981,2.06757 0.942578,0.008 -0.175183,1.15755 0.327628,0.14263 -0.176218,1.00562 -0.702799,0.0842 -0.491958,0.33176 -0.383956,0.58085 0.0083,0.57619 0.08681,0.50746 -0.366385,0.23978 -0.441317,-0.13126 -0.845428,0.24805 -0.566373,0.61857 -0.100375,0.63967 0.09257,0.67497 0.577687,0.56403 0.839281,0.30776 0.526066,-0.1447 0.394293,0.31058 -0.178801,0.49196 0.01033,0.60719 0.355015,0.58395 0.566375,0.36845 0.562243,0.0951 0.630968,-0.12093 0.568441,-0.46043 0.247015,-0.63046 -0.04186,-0.74207 0.444934,-0.46354 0.820105,0.11938 0.561887,-0.21124 0.47561,-0.54366 0.186284,-0.63351 -0.04234,-0.66047 -0.313297,-0.55128 -0.344115,-0.25025 -0.789947,-0.18821 -0.491142,0.0997 -0.544671,0.13901 0.223758,-0.71521 -0.223758,-1.02887 -0.742075,-0.56534 0.129194,-0.90021 0.327628,0.14418 0.15141,-1.54047 0.847495,0.11162 z"
+       style="fill:#f9f9f9;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       inkscape:connector-curvature="0" />
+    <g
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last.png"
+       transform="matrix(0.5,0,0,0.5,27.825443,107.16768)"
+       id="g1108">
+      <path
+         inkscape:connector-curvature="0"
+         d="m 52.318731,263.85257 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.48052,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,2.42884 z m 4.857681,-4.65097 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.480519,-2.42884 2.4805198,2.4288421 0 0 1 2.480519,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,2.42884 z m -9.301952,-0.10336 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.48052,-2.42884 2.4805198,2.4288421 0 0 1 2.48052,-2.42885 2.4805198,2.4288421 0 0 1 2.48052,2.42885 z m 4.547626,-4.44426 a 2.4805198,2.4288421 0 0 1 -2.48052,2.42884 2.4805198,2.4288421 0 0 1 -2.480519,-2.42884 2.4805198,2.4288421 0 0 1 2.480519,-2.42885 2.4805198,2.4288421 0 0 1 2.48052,2.42885 z"
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.02645833;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="path1106" />
+    </g>
+    <path
+       sodipodi:nodetypes="cccccccc"
+       inkscape:connector-curvature="0"
+       id="path1112"
+       d="m 53.620373,232.032 -0.64128,-0.40808 0.156446,-1.17775 -0.68014,0.0194 1.12708,-1.34084 0.7773,1.5546 -0.6024,-0.13602 z"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 53.080684,233.6192 0.223591,-1.92289"
+       id="path1114"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/pondahai/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       id="path1078"
+       d="m 69.697663,248.80408 -1.663981,2.06757 0.942578,0.008 -0.175183,1.15755 0.327628,0.14263 -0.176218,1.00562 -0.702799,0.0842 -0.491958,0.33177 -0.383956,0.58084 0.0083,0.57619 0.08682,0.50746 -0.366385,0.23978 -0.441317,-0.13126 -0.845428,0.24805 -0.566373,0.61857 -0.0078,1.31465 0.793234,0.67179 0.623734,0.19999 0.526066,-0.1447 0.394292,0.31058 -0.1788,0.49196 0.01033,0.6072 0.355015,0.58394 0.566375,0.36845 -0.04134,0.79117 -0.29714,-0.15813 -0.212905,1.55753 -0.804603,-0.12609 1.176671,2.31769 1.720826,-2.02366 -0.915189,0.0134 0.201539,-1.06143 -0.347266,-0.27337 0.08165,-0.94206 0.630968,-0.12092 0.568441,-0.46044 0.247015,-0.63045 -0.04186,-0.74208 0.444934,-0.46354 0.820105,0.11938 0.495578,-0.29766 v -2.42104 l -0.397391,-0.25218 -0.855244,0.032 -0.544671,0.13901 0.223758,-0.71521 -0.223758,-1.02887 -0.742075,-0.56534 0.129194,-0.90021 0.327628,0.14418 0.15141,-1.54047 0.847495,0.11162 z"
+       style="fill:#f9f9f9;fill-rule:evenodd;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       inkscape:connector-curvature="0" />
+    <path
+       sodipodi:nodetypes="cccccccc"
+       inkscape:connector-curvature="0"
+       id="path1081"
+       d="m 68.222532,261.6713 0.641272,0.40808 -0.219679,1.19356 0.680137,-0.0194 -1.127085,1.34084 -0.777299,-1.5546 0.602407,0.13602 z"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 69.728542,252.17718 -0.64128,-0.40808 0.156446,-1.17775 -0.68014,0.0194 1.12708,-1.34084 0.7773,1.5546 -0.6024,-0.13602 z"
+       id="path1083"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccc" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1085"
+       d="m 69.188853,253.76438 0.223591,-1.92289"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1088"
+       d="m 68.518076,262.08199 0.178874,-2.10176"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <g
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       transform="matrix(0.5,0,0,0.5,33.37255,164.3858)"
+       id="g1093">
+      <path
+         id="path1090"
+         transform="matrix(0.52916667,0,0,0.52916667,-66.278762,-330.8146)"
+         d="m 259.62891,961.80664 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.58985 4.6875964,4.5899378 0 0 0 4.6875,-4.58985 4.6875964,4.5899378 0 0 0 -4.6875,-4.58984 z m -8.59375,8.39844 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.5918 4.6875964,4.5899378 0 0 0 4.6875,-4.5918 4.6875964,4.5899378 0 0 0 -4.6875,-4.58984 z m 17.57812,0.19531 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.5918 4.6875964,4.5899378 0 0 0 2.85547,-0.96289 v -7.26562 a 4.6875964,4.5899378 0 0 0 -2.85547,-0.95313 z m -9.17969,8.79102 a 4.6875964,4.5899378 0 0 0 -4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,4.58984 4.6875964,4.5899378 0 0 0 4.6875,-4.58984 4.6875964,4.5899378 0 0 0 -4.6875,-4.58984 z"
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.04999999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         inkscape:connector-curvature="0" />
+    </g>
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1095"
+       d="m 68.259766,266.98175 -2.15021,1.39131 0.25297,3.28853 2.52965,1.13834 2.59289,-1.70751 -0.0632,-2.84586 z"
+       style="fill:#808080;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="ccccccc"
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1098"
+       d="m 69.318136,267.4845 -2.16215,1.52652 0.0671,3.04083 0.80493,0.40249 -0.0447,-3.08558 2.13979,-1.52649 z"
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="ccccc"
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1101"
+       d="m 66.261616,269.43584 0.89437,0.42481 0.0224,0.96144 -0.89437,-0.46952 z"
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       sodipodi:nodetypes="cccc"
+       inkscape:connector-curvature="0"
+       id="path1103"
+       d="m 70.551823,267.79458 0.311817,-1.88076 -0.709088,0.48706 0.879337,-8.46361"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1105"
+       d="m 66.172796,268.48373 0.98025,0.50591"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1107"
+       d="m 67.990986,269.40073 0.917,0.42688 0.85376,-0.34783"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1109"
+       d="m 70.599696,268.87899 0.79051,-0.61661"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1111"
+       d="m 68.907986,269.85922 0.0158,0.63241"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1113"
+       d="m 68.923796,271.55092 v 1.29645"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       sodipodi:nodetypes="cccccccc"
+       inkscape:connector-curvature="0"
+       id="path1115"
+       d="m 66.734876,268.04288 3.02626,1.2451 0.0346,0.77817 0.0346,2.14431 0.91652,-0.63984 -0.12105,-2.74955 -3.04355,-1.29697 z"
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       sodipodi:nodetypes="ccccccc"
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1117"
+       d="m 68.005636,270.19604 0.89437,0.33538 2.49754,-1.27513 0.0447,1.00616 -2.51989,1.20806 -0.87201,-0.35774 z"
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       style="fill:#f9f9f9;fill-rule:evenodd;stroke:none;stroke-width:0.99999994px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 202.54297 940.22266 L 196.25391 948.03711 L 199.81641 948.06641 L 199.1543 952.44141 L 200.39258 952.98047 L 199.72656 956.78125 L 197.07031 957.09961 L 195.21094 958.35352 L 193.75977 960.54883 L 193.79102 962.72656 L 194.11914 964.64453 L 192.73438 965.55078 L 191.06641 965.05469 L 187.87109 965.99219 L 185.73047 968.33008 L 185.35156 970.74805 L 185.70117 973.29883 L 187.88477 975.43164 L 191.05664 976.59375 L 193.04492 976.04688 L 194.53516 977.2207 L 193.85938 979.08008 L 193.89844 981.375 L 195.24023 983.58203 L 197.38086 984.97461 L 199.50586 985.33398 L 201.89062 984.87695 L 204.03906 983.13672 L 204.97266 980.75391 L 204.81445 977.94922 L 206.49609 976.19727 L 209.5957 976.64844 L 211.43164 975.95898 L 211.43164 965.8418 L 208.58984 965.16406 L 206.73438 965.54102 L 204.67578 966.06641 L 205.52148 963.36328 L 204.67578 959.47461 L 201.87109 957.33789 L 202.35938 953.93555 L 203.59766 954.48047 L 204.16992 948.6582 L 207.37305 949.08008 L 202.54297 940.22266 z "
+       transform="scale(0.26458333)"
+       id="path1119"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <g
+       id="g1123"
+       transform="matrix(0.5,0,0,0.5,27.825443,127.27602)"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300">
+      <path
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0.04999999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="M 199.54492 957.68945 A 4.6875965 4.5899378 0 0 0 194.85742 962.2793 A 4.6875965 4.5899378 0 0 0 199.54492 966.86914 A 4.6875965 4.5899378 0 0 0 204.23242 962.2793 A 4.6875965 4.5899378 0 0 0 199.54492 957.68945 z M 190.95117 966.08789 A 4.6875965 4.5899378 0 0 0 186.26367 970.67773 A 4.6875965 4.5899378 0 0 0 190.95117 975.26758 A 4.6875965 4.5899378 0 0 0 195.63867 970.67773 A 4.6875965 4.5899378 0 0 0 190.95117 966.08789 z M 208.5293 966.2832 A 4.6875965 4.5899378 0 0 0 203.8418 970.87305 A 4.6875965 4.5899378 0 0 0 208.5293 975.46289 A 4.6875965 4.5899378 0 0 0 211.43164 974.47656 L 211.43164 967.27539 A 4.6875965 4.5899378 0 0 0 208.5293 966.2832 z M 199.34961 975.07227 A 4.6875965 4.5899378 0 0 0 194.66211 979.66211 A 4.6875965 4.5899378 0 0 0 199.34961 984.25195 A 4.6875965 4.5899378 0 0 0 204.03711 979.66211 A 4.6875965 4.5899378 0 0 0 199.34961 975.07227 z "
+         transform="matrix(0.52916667,0,0,0.52916667,-55.650886,-254.55204)"
+         id="path1121" />
+    </g>
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 53.620373,252.14034 -0.64128,-0.40808 0.156446,-1.17775 -0.68014,0.0194 1.12708,-1.34084 0.7773,1.5546 -0.6024,-0.13602 z"
+       id="path1125"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccc" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:connector-curvature="0"
+       id="path1127"
+       d="m 53.080684,253.72754 0.223591,-1.92289"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+    <path
+       style="fill:#808080;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 51.855598,266.98175 -2.15021,1.39131 0.25297,3.28853 2.52965,1.13834 2.59289,-1.70751 -0.0632,-2.84586 z"
+       id="path1164"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 52.913968,267.4845 -2.16215,1.52652 0.0671,3.04083 0.80493,0.40249 -0.0447,-3.08558 2.13979,-1.52649 z"
+       id="path1167"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 49.857448,269.43584 0.89437,0.42481 0.0224,0.96144 -0.89437,-0.46952 z"
+       id="path1169"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       sodipodi:nodetypes="ccccc" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 54.147655,267.79458 0.311817,-1.88076 -0.709088,0.48706 0.879337,-8.46361"
+       id="path1171"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccc"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 49.768628,268.48373 0.98025,0.50591"
+       id="path1173"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 51.586818,269.40073 0.917,0.42688 0.85376,-0.34783"
+       id="path1175"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 54.195528,268.87899 0.79051,-0.61661"
+       id="path1177"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 52.503818,269.85922 0.0158,0.63241"
+       id="path1179"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 52.519628,271.55092 v 1.29645"
+       id="path1181"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 50.330708,268.04288 3.02626,1.2451 0.0346,0.77817 0.0346,2.14431 0.91652,-0.63984 -0.12105,-2.74955 -3.04355,-1.29697 z"
+       id="path1183"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccc"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       style="fill:#ffffff;fill-rule:evenodd;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 51.601468,270.19604 0.89437,0.33538 2.49754,-1.27513 0.0447,1.00616 -2.51989,1.20806 -0.87201,-0.35774 z"
+       id="path1185"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_note_left_last_packager.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300"
+       sodipodi:nodetypes="ccccccc" />
+    <g
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_volume.png"
+       transform="matrix(0.81,0,0,0.81,53.883307,71.65734)"
+       id="g1118">
+      <ellipse
+         ry="4.9970555"
+         rx="5.1097713"
+         cy="238.14597"
+         cx="115.32256"
+         id="ellipse1128"
+         style="opacity:1;fill:#f2f2f2;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.41074127;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <ellipse
+         style="opacity:1;fill:#f2f2f2;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.41074127;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="ellipse1126"
+         cx="89.19088"
+         cy="238.14597"
+         rx="5.1097713"
+         ry="4.9970555" />
+      <ellipse
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.37255442;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         id="ellipse1111"
+         cx="115.32256"
+         cy="238.14597"
+         rx="4.6347132"
+         ry="4.5324764" />
+      <path
+         style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         d="m 113.68157,235.28717 -1.08469,0.93069 1.61592,1.88257 -2.00297,1.71928 0.84387,0.9834 2.00298,-1.71927 1.73633,2.02313 1.08469,-0.9307 -1.73633,-2.02313 2.15749,-1.85156 -0.84388,-0.98341 -2.15749,1.85157 z"
+         id="path1116"
+         inkscape:connector-curvature="0" />
+      <ellipse
+         ry="4.5324764"
+         rx="4.6347132"
+         cy="238.14597"
+         cx="89.19088"
+         id="ellipse1122"
+         style="opacity:1;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.37255442;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+      <path
+         inkscape:connector-curvature="0"
+         id="path1124"
+         d="m 86.436699,237.60631 -1.084692,0.93069 1.615922,1.88257 0.01932,0.0309 0.84387,0.9834 2.002982,-1.71927 -0.04477,0.0379 1.08469,-0.9307 0.04477,-0.0379 2.15749,-1.85156 -0.84388,-0.98341 -4.17978,3.5399 z"
+         style="opacity:1;fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+         sodipodi:nodetypes="ccccccccccccc" />
+    </g>
+    <path
+       sodipodi:nodetypes="cccccccc"
+       inkscape:connector-curvature="0"
+       id="path1120"
+       d="m 71.926794,39.598591 -0.64128,-0.40808 0.156446,-1.17775 -0.68014,0.0194 1.12708,-1.34084 0.7773,1.5546 -0.6024,-0.13602 z"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 70.110512,55.70549 0.64128,0.40808 -0.156446,1.17775 0.68014,-0.0194 -1.12708,1.34084 -0.7773,-1.5546 0.6024,0.13602 z"
+       id="path1122"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccc" />
+    <path
+       sodipodi:nodetypes="cccccccc"
+       inkscape:connector-curvature="0"
+       id="path1126"
+       d="m 63.335638,46.42015 -0.40808,0.64128 -1.17775,-0.156446 0.0194,0.68014 -1.34084,-1.12708 1.5546,-0.7773 -0.13602,0.6024 z"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/Users/test/Dropbox/scratchboy/root/var/www/html/Menu_keypad_setting.png"
+       style="opacity:1;fill:#000000;fill-rule:evenodd;stroke:#000000;stroke-width:0.098;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 79.086579,48.18558 0.40808,-0.64128 1.17775,0.156446 -0.0194,-0.68014 1.34084,1.12708 -1.5546,0.7773 0.13602,-0.6024 z"
+       id="path1128"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccc" />
+  </g>
+</svg>

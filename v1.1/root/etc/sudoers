@@ -1,0 +1,41 @@
+#
+# This file MUST be edited with the 'visudo' command as root.
+#
+# Please consider adding local content in /etc/sudoers.d/ instead of
+# directly modifying this file.
+#
+# See the man page for details on how to write a sudoers file.
+#
+Defaults	env_reset
+Defaults	mail_badpass
+Defaults	secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+
+# Host alias specification
+
+# User alias specification
+
+# Cmnd alias specification
+
+# User privilege specification
+root	ALL=(ALL:ALL) ALL
+
+# Allow members of group sudo to execute any command
+%sudo	ALL=(ALL:ALL) ALL
+
+# See sudoers(5) for more information on "#include" directives:
+
+#includedir /etc/sudoers.d
+
+www-data ALL=NOPASSWD: /sbin/iwlist
+www-data ALL=NOPASSWD: /sbin/ifup
+www-data ALL=NOPASSWD: /sbin/ifdown
+www-data ALL=NOPASSWD: /bin/cp
+www-data ALL=NOPASSWD: /usr/bin/killall
+www-data ALL=NOPASSWD: /usr/bin/amixer
+www-data ALL=NOPASSWD: /bin/systemctl
+www-data ALL=NOPASSWD: /sbin/wpa_cli
+www-data ALL=NOPASSWD: /bin/mv
+www-data ALL=NOPASSWD: /bin/chown
+www-data ALL=NOPASSWD: /bin/chmod
+www-data ALL=NOPASSWD: /bin/rm
+

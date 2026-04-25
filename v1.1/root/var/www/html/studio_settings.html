@@ -1,0 +1,299 @@
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+<style  type="text/css">
+input
+{
+    font-size:60px;
+    width:60px;
+}
+input:focus,
+textarea:focus {
+  /* override default browser outline */
+
+  outline: none;
+  /* apply other styles */
+
+  outline: 2px solid #F47E58;
+  border-radius: 5px;
+}
+input:focus,
+textarea:focus
+{
+    background-color: #FFFF66;
+}
+.pp{
+        position:fixed;
+        top: 30px;
+        width: 100%;
+        z-index:1;
+        top:5px;
+
+    }
+header{
+      background-color: gray;
+    }
+</style>
+</head>
+<body>
+
+    <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script> -->
+<script src="/jquery-2.2.4.min.js"></script>
+<header class="pp">
+    <h1>Studio Connect Setting</h1>
+    </header>
+<br>
+<br>
+<br>
+<br>
+<input class='move' value=" " id="digit1" maxlength="1" autofocus />
+<input class='move' value=" " id="digit2" maxlength="1" />
+<input class='move' value=" " id="digit3" maxlength="1" />
+<input class='move' value=" " id="digit4" maxlength="1" />
+<input class='move' value=" " id="digit5" maxlength="1" />
+<input class='move' value=" " id="digit6" maxlength="1" />
+<input class='move' value=" " id="digit7" maxlength="1" />
+<input class='move' value=" " id="digit8" maxlength="1" />
+<input class='move' value=" " id="digit9" maxlength="1" /><br>
+<h1 id="studio_id" hidden></h1>
+<img src="/studios_number.png"/>
+    <script src="/cookie.js"></script>
+<script>
+$(document).keydown(
+    function(e)
+    {    
+        if (e.keyCode == 39) {      
+            $(".move:focus").next().focus();
+   
+        }
+        if (e.keyCode == 37) {      
+            $(".move:focus").prev().focus();
+   
+        }
+    }
+);
+
+/*
+https://github.com/nakupanda/number-updown
+*/
+/* ================================================
+ * Increase/decrease number for Input field by using arrow up/down keys.
+ * 
+ * Useful when it's not possible to use HTML5's Number.
+ * 
+ * No modern version of jQuery UI is required.
+ * 
+ * Licensed under The MIT License.
+ * ================================================ */
+
+!function($) {
+    "use strict";
+
+    var Updown = function($element, options) {
+        this.defaultOptions = {
+            step: 1,
+            shiftStep: 6,
+            circle: false,
+            min: null,
+            max: null
+        };
+        this.init($element, options);
+    };
+
+    Updown.prototype = {
+        constructor: Updown,
+        init: function($element, options) {
+            this.$element = $element;
+            this.options = $.extend(true, this.defaultOptions, options);
+            this.watchKeyboard();
+            //this.watchMouse();
+            
+            return this;
+        },
+        watchKeyboard: function() {
+            var self = this;
+            this.$element.bind('keydown', function(event) {
+                var code = (event.keyCode ? event.keyCode : event.which);
+                if (self.keysMap[code] && !isNaN(self.getInputVal())) {
+                    self.keysMap[code].call(self, event);
+                    event.preventDefault();
+                }
+            });
+
+            return this;
+        },
+        watchMouse: function() {
+            var self = this;
+            this.$element.bind('mousewheel DOMMouseScroll', function(event) {
+                var e = window.event || event; // old IE support
+                var delta = Math.max(-1, Math.min(1, (e.wheelDelta || -e.detail || -e.originalEvent.detail)));
+                if (delta < 0) {
+                    self.keysMap[40].call(self, event);
+                } else {
+                    self.keysMap[38].call(self, event);
+                }
+                event.preventDefault();
+            });
+
+            return this;
+        },
+        keysMap: {
+            38: function(event) {
+                this.increase(event);
+                this.triggerEvents();
+
+                return this;
+            },
+            40: function(event) {
+                this.decrease(event);
+                this.triggerEvents();
+
+                return this;
+            }
+        },
+        getNumberVal: function(val) {
+            if (!val) {
+                return 0;
+            }
+
+            return Number(val);
+        },
+        getASCIIVal: function(val) {
+        		if (!val) {
+            		return 0;
+            }
+            
+            return val.charCodeAt();
+        },
+        getInputVal: function() {
+            //return this.getNumberVal(this.$element.val());
+            return this.getASCIIVal(this.$element.val());
+        },
+        setInputVal: function(val) {
+            //this.$element.val(val);
+						this.$element.val(String.fromCharCode(val));
+            return this;
+        },
+        increase: function(event) {
+            var step = event.shiftKey ? this.options.shiftStep : this.options.step;
+            var val = this.getInputVal() + step;
+            if (this.options.max !== null && val > this.options.max) {
+                val = this.options.circle ? this.options.min : this.options.max;
+            }
+            if (this.options.min !== null && val < this.options.min) {
+                val = this.options.circle ? this.options.max : this.options.min;
+            }
+            this.setInputVal(val);
+            document.getElementById("studio_id").innerHTML=document.getElementById("digit1").value+document.getElementById("digit2").value+document.getElementById("digit3").value+document.getElementById("digit4").value+document.getElementById("digit5").value+document.getElementById("digit6").value+document.getElementById("digit7").value+document.getElementById("digit8").value+document.getElementById("digit9").value;
+            doCookieSetup("studio_id",document.getElementById("studio_id").innerHTML.replace(/^\s+|\s+$/g, ""));
+            return this;
+        },
+        decrease: function(event) {
+            var step = event.shiftKey ? this.options.shiftStep : this.options.step;
+            var val = this.getInputVal() - step;
+            if (this.options.max !== null && val > this.options.max) {
+                val = this.options.circle ? this.options.min : this.options.max;
+            }
+            if (this.options.min !== null && val < this.options.min) {
+                val = this.options.circle ? this.options.max : this.options.min;
+            }
+            this.setInputVal(val);
+            document.getElementById("studio_id").innerHTML=document.getElementById("digit1").value+document.getElementById("digit2").value+document.getElementById("digit3").value+document.getElementById("digit4").value+document.getElementById("digit5").value+document.getElementById("digit6").value+document.getElementById("digit7").value+document.getElementById("digit8").value+document.getElementById("digit9").value;
+            doCookieSetup("studio_id",document.getElementById("studio_id").innerHTML.replace(/^\s+|\s+$/g, ""));
+            return this;
+        },
+        triggerEvents: function() {
+            this.$element.trigger('keyup');
+
+            return this;
+        }
+    };
+
+    $.fn.updown = function(options) {
+        return this.each(function(index) {
+            var $this = $(this);
+            var data = $this.data('updown');
+            if (!data) {
+                $this.data('updown', new Updown($(this), options));
+            }
+        });
+    };
+}(window.jQuery);
+
+$('#digit1').updown({
+            min: " ".charCodeAt(),
+            max: "9".charCodeAt(),
+            circle: true
+        });
+$('#digit2').updown({
+            min: " ".charCodeAt(),
+            max: "9".charCodeAt(),
+            circle: true
+        });
+$('#digit3').updown({
+            min: " ".charCodeAt(),
+            max: "9".charCodeAt(),
+            circle: true
+        });
+$('#digit4').updown({
+            min: " ".charCodeAt(),
+            max: "9".charCodeAt(),
+            circle: true
+        });
+$('#digit5').updown({
+            min: " ".charCodeAt(),
+            max: "9".charCodeAt(),
+            circle: true
+        });
+$('#digit6').updown({
+            min: " ".charCodeAt(),
+            max: "9".charCodeAt(),
+            circle: true
+        });
+$('#digit7').updown({
+            min: " ".charCodeAt(),
+            max: "9".charCodeAt(),
+            circle: true
+        });
+$('#digit8').updown({
+            min: " ".charCodeAt(),
+            max: "9".charCodeAt(),
+            circle: true
+        });
+$('#digit9').updown({
+            min: " ".charCodeAt(),
+            max: "9".charCodeAt(),
+            circle: true
+        });
+
+
+window.onload = function() {
+  // console.log("window loaded")
+  var studio_id = getCookie("studio_id");
+  document.getElementById("digit1").value = studio_id.charAt(0);
+  document.getElementById("digit2").value = studio_id.charAt(1);
+  document.getElementById("digit3").value = studio_id.charAt(2);
+  document.getElementById("digit4").value = studio_id.charAt(3);
+  document.getElementById("digit5").value = studio_id.charAt(4);
+  document.getElementById("digit6").value = studio_id.charAt(5);
+  document.getElementById("digit7").value = studio_id.charAt(6);
+  document.getElementById("digit8").value = studio_id.charAt(7);
+  document.getElementById("digit9").value = studio_id.charAt(8);
+  document.getElementById("digit1").focus();
+  // console.log("window loaded, send message");
+  top.postMessage("showCheckDismiss","*");
+};
+
+</script>
+<script>
+    $("body").css("overflow", "hidden"); 
+
+    window.addEventListener('click', function(e) {
+        //window.history.back();
+        parent.location.reload();
+        //e.preventDefault();
+        //document.getElementById("digit1").focus();
+    });
+</script>
+    </body>
+    </html>

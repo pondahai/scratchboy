@@ -1,0 +1,837 @@
+<html lang="en" style="width:720px;height:480px;">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    input
+    {
+        font-size:25px;
+        width:25px;
+        line-height: 1.25em;
+        border:none;
+    }
+    input:focus,
+    textarea:focus {
+      /* override default browser outline */
+
+      outline: none;
+      /* apply other styles */
+
+      outline: 2px solid #F47E58;
+      border-radius: 5px;
+    }
+    input:focus,
+    textarea:focus
+    {
+        background-color: #FFFF66;
+    }
+/*
+    #loadingMessage {
+      width: 100%;
+      height: 100%;
+      z-index: 1000;
+      background: #ccc;
+      top: 0px;
+      left; 0px;
+      position: absolute;
+  }
+*/
+
+  .no-js #loader { display: none;  }
+    .js #loader { display: block; position: absolute; left: 100px; top: 0; }
+/*    .se-pre-con {
+      position: fixed;
+      left: 0px;
+      top: 0px;
+      width: 100%;
+      height: 100%;
+      z-index: 9999;
+      background: url(/Preloader_11.gif) center no-repeat #fff;
+    }*/
+
+/* menu */
+.menu {
+  width: 70%;
+  z-index: 1;
+  box-shadow: 0 4px 5px 3px rgba(0, 0, 0, 0.2);
+  position: fixed;
+  display: none;
+  transition: 0.2s display ease-in;
+  background: gray;
+
+/*  .menu-options {
+    list-style: none;
+    padding: 10px 0;
+    z-index: 1;
+    
+    .menu-option {
+      font-weight: 500;
+      z-index: 1;
+      font-size: 14px;
+      padding: 10px 40px 10px 20px;
+      // border-bottom: 1.5px solid rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+
+      &:hover {
+        background: rgba(0, 0, 0, 0.2);
+      }
+    }
+  }*/
+}
+
+#slider-vertical{
+       float: right;
+       position: absolute;
+       right: 0%;
+       top: 20%;
+       z-index: 1000;
+}
+
+/*  Ripple */
+
+.ripple {
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 0, 255, 0.4);
+  transform: scale(0);
+  position: absolute;
+  opacity: 1;
+}
+.rippleEffect {
+    animation: rippleDrop .6s linear;
+}
+
+@keyframes rippleDrop {
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+  </style>
+  <link rel="stylesheet" href="/jquery-ui.css">
+  <script src="/jquery-2.2.4.min.js"></script>
+  <script src="/jquery-ui.min.js"></script>
+  <script src="/cookie.js"></script>
+</head>
+<body>
+  <div class="menu" style="top:5%;left:5%;width:90%;float:left;">
+    <div id="menu_title" style="top:47%;left:30%;height:24px;position: absolute;"></div>
+    <div id="menu_owner" style="top:53%;left:30%;height:24px;position: absolute;"></div>
+    <div id="slider-vertical" style="top:25%;left:42%;height:150px;position: absolute;"></div>
+    <input class='move' id='sw6' value="&#9251;" maxlength="1" autofocus style="top:50.5%;left:69%;position: absolute;"/>
+    <input class='move' id='sw8' value="&#8679;" maxlength="1"           style="top:37.5%;left:78.5%;position: absolute;"/>
+    <input class='move' id='sw10' value="x" maxlength="1"         style="top:65.5%;left:78%;position: absolute;"/>
+    <input class='move' id='sw11' value="1" maxlength="1"         style="top:51%;left:87%;position: absolute;"/>
+    <img src="" width="100%"/>
+    <input hidden id="menu_project_id" value=""/>
+  </div>
+  <div class="check_dismiss">
+    <img src="/Menu_check.png" id="menu_check" style="top:80%;left:1%;position: absolute;display:none;"/>
+    <img src="/Menu_dismiss.png" id="menu_dismiss" style="top:80%;left:86%;position: absolute;display:none;"/>
+  </div>
+  <div class="MenuKey">
+    <img src="/Menu_key_right.png" id="menu_key_right" style="top:77%;right:0px;position: absolute;display:none;"/>
+  </div>
+
+  <!-- <div class="se-pre-con"></div> -->
+
+  <div id="wifi_status" style="background-color: rgba(0,0,0,.3); top: 43px; left: 465px;position: relative;height:40px;width:150px" >
+    <img id="wifi_icon_header" src="/cgi-bin/4.png" style="height:20px;top:10px;position: absolute;display:none"/>
+    <div id="ssid" style="top:0px;left:28px;position: absolute;display:none;"></div>
+    <div id="ipaddr" style="top:18px;left:28px;position: absolute;display:none;"></div>
+  </div>
+
+  <iframe height="100%" width="100%" src="/scratchboy.html?v=" id="foo" style=""></iframe>
+  <!-- <div id="loadingMessage">Loading...</div> -->
+
+<script>
+  $("body").click(function (e) {
+  
+  // Remove any old one
+  $(".ripple").remove();
+
+  // Setup
+  var posX = $(this).offset().left,
+      posY = $(this).offset().top,
+      buttonWidth = $(this).width(),
+      buttonHeight =  $(this).height();
+  
+  // Add the element
+  $(this).prepend("<span class='ripple'></span>");
+
+  
+ // Make it round!
+  if(buttonWidth >= buttonHeight) {
+    buttonHeight = buttonWidth;
+  } else {
+    buttonWidth = buttonHeight; 
+  }
+  
+  // Get the center of the element
+  var x = e.pageX - posX - buttonWidth / 2;
+  var y = e.pageY - posY - buttonHeight / 2;
+  
+ 
+  // Add the ripples CSS and start the animation
+  $(".ripple").css({
+    width: buttonWidth,
+    height: buttonHeight,
+    top: y + 'px',
+    left: x + 'px'
+  }).addClass("rippleEffect");
+});
+</script>
+<script>
+  $( function() {
+    $( "#slider-vertical" ).slider({
+      orientation: "vertical",
+      range: "min",
+      min: 0,
+      max: 100,
+      value: 60,
+    });
+  } );
+  </script>
+  <script>
+  var system_volume = parseInt(getCookie("volume"));
+
+  function send_volume_set(parameter) {
+  // code to be executed
+  var http = new XMLHttpRequest();
+  var url = '/cgi-bin/volume.lua'+'?set='+parameter+'%';
+  //var params = 'set='+parameter+"%";
+  http.open('GET', url, true);
+
+  //Send the proper header information along with the request
+  //http.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+  //http.setRequestHeader('Content-type', 'application/json');
+
+  http.send();
+}
+
+function updateKeypadValue_in_iframe(project_id) {
+  var iframe = document.getElementById('foo');
+  if(iframe.contentDocument) {
+    // console.log("iframe.contentDocument");
+    var innerDoc = iframe.contentDocument || iframe.contentWindow.document;
+    var innerWindow = iframe.contentWindow;  
+    if (innerDoc.getElementById(project_id+"sw6")) {
+      innerDoc.getElementById(project_id+"sw6").innerHTML = document.getElementById("sw6").value;
+    }
+    if (innerDoc.getElementById(project_id+"sw8")) {
+      innerDoc.getElementById(project_id+"sw8").innerHTML = document.getElementById("sw8").value;
+    }
+    if (innerDoc.getElementById(project_id+"sw10")) {
+      innerDoc.getElementById(project_id+"sw10").innerHTML = document.getElementById("sw10").value;
+    }
+    if (innerDoc.getElementById(project_id+"sw11")) {
+      innerDoc.getElementById(project_id+"sw11").innerHTML = document.getElementById("sw11").value;
+    }
+  }  
+  
+}
+
+var key_map = ['␣','⇧','⇩','⇨','⇦','a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z','0','1','2','3','4','5','6','7','8','9'];
+
+/*
+https://github.com/nakupanda/number-updown
+*/
+/* ================================================
+ * Increase/decrease number for Input field by using arrow up/down keys.
+ * 
+ * Useful when it's not possible to use HTML5's Number.
+ * 
+ * No modern version of jQuery UI is required.
+ * 
+ * Licensed under The MIT License.
+ * ================================================ */
+
+!function($) {
+    "use strict";
+    
+
+    var Updown = function($element, options) {
+        this.defaultOptions = {
+            step: 1,
+            shiftStep: 6,
+            circle: false,
+            min: null,
+            max: null
+        };
+        this.init($element, options);
+    };
+
+    Updown.prototype = {
+        constructor: Updown,
+        init: function($element, options) {
+            this.$element = $element;
+            this.options = $.extend(true, this.defaultOptions, options);
+            this.watchKeyboard();
+            //this.watchMouse();
+            
+            return this;
+        },
+        watchKeyboard: function() {
+            var self = this;
+            this.$element.bind('keydown', function(event) {
+                var code = (event.keyCode ? event.keyCode : event.which);
+                if (self.keysMap[code] && !isNaN(self.getInputVal())) {
+                    self.keysMap[code].call(self, event);
+                    event.preventDefault();
+                }
+            });
+
+            return this;
+        },
+        watchMouse: function() {
+            var self = this;
+            this.$element.bind('mousewheel DOMMouseScroll', function(event) {
+                var e = window.event || event; // old IE support
+                var delta = Math.max(-1, Math.min(1, (e.wheelDelta || -e.detail || -e.originalEvent.detail)));
+                if (delta < 0) {
+                    self.keysMap[40].call(self, event);
+                } else {
+                    self.keysMap[38].call(self, event);
+                }
+                event.preventDefault();
+            });
+
+            return this;
+        },
+        keysMap: {
+            38: function(event) {
+                this.increase(event);
+                this.triggerEvents();
+
+                return this;
+            },
+            40: function(event) {
+                this.decrease(event);
+                this.triggerEvents();
+
+                return this;
+            }
+        },
+        getNumberVal: function(val) {
+            if (!val) {
+                return 0;
+            }
+
+            return Number(val);
+        },
+        getASCIIVal: function(val) {
+            if (!val) {
+                return 0;
+            }
+            
+            return val.charCodeAt();
+        },
+        getInputVal: function() {
+            //return this.getNumberVal(this.$element.val());
+            return this.getASCIIVal(this.$element.val());
+            // console.log("get: ", this.$element.val());
+            // console.log("charCodeAt(): ", this.$element.val().charCodeAt());
+            // return this.$element.val();
+        },
+        setInputVal: function(val) {
+            // console.log("set: ", val);
+            //console.log("fromCharCode: ", String.fromCharCode(val));
+            // this.$element.val(val);
+            //console.log("set: ", val, String.fromCharCode(val));
+            this.$element.val(String.fromCharCode(val));
+            return this;
+        },
+        increase: function(event) {
+            var val = key_map.indexOf(String.fromCharCode(this.getInputVal()));
+            if (val < key_map.length - 1) {
+              val = val + 1;
+            }else{
+              val = 0;
+            }
+            this.setInputVal(key_map[val].charCodeAt());
+            // replace keypad setting
+            var project_keypad_setting_list_array = [];
+            var ls_project_keypad_list_origin = localStorage.getItem("project_keypad_list");
+            var ls_project_keypad_list_array = [];
+            if (ls_project_keypad_list_origin && JSON.parse(ls_project_keypad_list_origin) && JSON.parse(ls_project_keypad_list_origin).array) {
+                ls_project_keypad_list_array = JSON.parse(ls_project_keypad_list_origin).array;
+            }else{
+                ls_project_keypad_list_array = [];
+            }
+
+            // get project_id
+            var projectID = menu.getElementsByTagName('input')[4].value;
+            if (ls_project_keypad_list_array) {
+                var keypad_setting = ls_project_keypad_list_array.forEach(function(e){
+                    if (e.id == projectID) {
+
+                        // replace value in the localstorage
+                        // 1.remove
+                        ls_project_keypad_list_array.splice(ls_project_keypad_list_array.findIndex(obj => obj.id==projectID),1);
+                        // 2.insert
+                        var this_project_keypad_setting = {
+                           "id" : projectID,
+                           "keypad_setting" : "sw6="+document.getElementById("sw6").value+"&"+"sw8="+document.getElementById("sw8").value+"&"+"sw10="+document.getElementById("sw10").value+"&"+"sw11="+document.getElementById("sw11").value
+                        };
+                        ls_project_keypad_list_array.push(this_project_keypad_setting);
+                        // 3.write back
+                        var json_keypad_setting = {"array":ls_project_keypad_list_array};
+                        localStorage.setItem("project_keypad_list",JSON.stringify(json_keypad_setting));
+
+                        // update the keypad value that in the iframe
+                        updateKeypadValue_in_iframe(projectID);
+
+                    }
+                });
+            }
+
+
+            //document.getElementById("keypad_settings_string").innerHTML="sw6="+document.getElementById("sw6").value+"&"+"sw8="+document.getElementById("sw8").value+"&"+"sw10="+document.getElementById("sw10").value+"&"+"sw11="+document.getElementById("sw11").value;
+            //doCookieSetup("keypad_settings_string",document.getElementById("keypad_settings_string").innerHTML.replace(/^\s+|\s+$/g, ""));
+            console.log('');
+            return this;
+        },
+        decrease: function(event) {
+            var val = key_map.indexOf(String.fromCharCode(this.getInputVal()));
+            if (val > 0) {
+              val = val - 1;
+            }else{
+              val = key_map.length - 1;
+            }
+            this.setInputVal(key_map[val].charCodeAt());
+            // replace keypad setting
+            var project_keypad_setting_list_array = [];
+            var ls_project_keypad_list_origin = localStorage.getItem("project_keypad_list");
+            var ls_project_keypad_list_array = [];
+            if (ls_project_keypad_list_origin && JSON.parse(ls_project_keypad_list_origin) && JSON.parse(ls_project_keypad_list_origin).array) {
+                ls_project_keypad_list_array = JSON.parse(ls_project_keypad_list_origin).array;
+            }else{
+                ls_project_keypad_list_array = [];
+            }
+
+            // get project_id
+            var projectID = menu.getElementsByTagName('input')[4].value;
+            if (ls_project_keypad_list_array) {
+                var keypad_setting = ls_project_keypad_list_array.forEach(function(e){
+                    if (e.id == projectID) {
+
+                        // replace value in the localstorage
+                        // 1.remove
+                        ls_project_keypad_list_array.splice(ls_project_keypad_list_array.findIndex(obj => obj.id==projectID),1);
+                        // 2.insert
+                        var this_project_keypad_setting = {
+                           "id" : projectID,
+                           "keypad_setting" : "sw6="+document.getElementById("sw6").value+"&"+"sw8="+document.getElementById("sw8").value+"&"+"sw10="+document.getElementById("sw10").value+"&"+"sw11="+document.getElementById("sw11").value
+                        };
+                        ls_project_keypad_list_array.push(this_project_keypad_setting);
+                        // 3.write back
+                        var json_keypad_setting = {"array":ls_project_keypad_list_array};
+                        localStorage.setItem("project_keypad_list",JSON.stringify(json_keypad_setting));
+
+                        // update the keypad value that in the iframe
+                        updateKeypadValue_in_iframe(projectID);
+                    }
+                });
+            }
+
+            //document.getElementById("keypad_settings_string").innerHTML="sw6="+document.getElementById("sw6").value+"&"+"sw8="+document.getElementById("sw8").value+"&"+"sw10="+document.getElementById("sw10").value+"&"+"sw11="+document.getElementById("sw11").value;
+            //doCookieSetup("keypad_settings_string",document.getElementById("keypad_settings_string").innerHTML.replace(/^\s+|\s+$/g, ""));
+            console.log('');
+            return this;
+        },
+        triggerEvents: function() {
+            this.$element.trigger('keyup');
+
+            return this;
+        }
+    };
+
+    $.fn.updown = function(options) {
+        return this.each(function(index) {
+            var $this = $(this);
+            var data = $this.data('updown');
+            if (!data) {
+                $this.data('updown', new Updown($(this), options));
+            }
+        });
+    };
+}(window.jQuery);
+
+$('#sw6').updown({
+            circle: true
+        });
+$('#sw8').updown({
+            circle: true
+        });
+$('#sw10').updown({
+            circle: true
+        });
+$('#sw11').updown({
+            circle: true
+        });
+
+
+// force focus and deleiver key press from event into iframe
+  $(document).keydown(function(event) {
+    if (!menuVisible) {
+      $("iframe")[0].contentWindow.focus();
+      // var key = (event.keyCode ? event.keyCode : event.which); 
+      // var press = jQuery.Event("keypress");
+      // press.ctrlKey = false;
+      // press.which = key;
+      //console.log(key);
+      $("iframe")[0].contentWindow.$("body").first().trigger(event);
+    }
+    console.log("keydown: ", event.keyCode, "volume: ", system_volume);
+    // keypad settings
+    if (menu_Keypad_settings) {
+      if (event.keyCode == 38) {
+      }
+      if (event.keyCode == 40) {
+      }
+      if (event.keyCode == 37) {
+        $(".move:focus").prev().focus();
+      }
+      if (event.keyCode == 39) {
+        $(".move:focus").next().focus();
+      }
+    }
+    // volume adjust
+    if (menu_Volueme_adjustable) {
+      if (event.keyCode == 38) {
+        if ((system_volume + 10) <= 100) {
+          system_volume += 10;
+          doCookieSetup("volume",system_volume);
+          send_volume_set(system_volume);
+          $("#slider-vertical").slider('value',system_volume);
+        }
+        // event.preventDefault();
+        // event.keyCode = 175;
+        // $(event.target).trigger(event);
+
+        // var video = $('video');
+      //    var videoEl = video[0];
+      //    if (videoEl.volume + 0.1 <= 1) {
+    //          videoEl.volume += 0.1;
+    //        }
+    //          console.log(videoEl.volume);
+
+
+      //    var vid = document.querySelector('video');
+      //      if (vid.volume + 0.1 <= 1) {
+        //      vid.volume += 0.1;
+          // }
+          // console.log(vid.volume);
+          
+      }
+      if (event.keyCode == 40) {
+        if ((system_volume - 10) >= 0) {
+          system_volume -= 10;
+          doCookieSetup("volume",system_volume);
+          send_volume_set(system_volume);
+          $("#slider-vertical").slider('value',system_volume);
+        }
+
+        // event.preventDefault();
+        // event.keyCode = 174;
+        // $(event.target).trigger(event);
+
+        // var video = $('video');
+      //    var videoEl = video[0];
+      //    if (videoEl.volume - 0.1 >= 0) {
+    //          videoEl.volume -= 0.1;
+    //        }
+    //        console.log(videoEl.volume);
+
+      //    var vid = document.querySelector('video');
+      //      if (vid.volume - 0.1 >= 0) {
+        //      vid.volume -= 0.1;
+          // }
+          // console.log(vid.volume);
+        
+      }
+      //console.log(event.keyCode);
+    }
+ });
+ //    $('#foo').ready(function () {
+ //        $('#loadingMessage').css('display', 'none');
+ // });
+ //    $('#foo').load(function () {
+ //        $('#loadingMessage').css('display', 'none');
+ // });
+
+</script>
+
+<!-- popup menu -->
+  <script>
+    const menu = document.querySelector(".menu");
+
+let menuVisible = false;
+let menu_Volueme_adjustable = false;
+let menu_Keypad_settings = false;
+
+const toggleMenu = ({obj, command}) => {
+  if (command === "show"){
+    // menu.style.left = window.innerWidth / 4 - ($('.menu img').width() );
+    // menu.style.top = window.innerHeight / 8 - (menu.offsetHeight / 2);
+    if (obj === "volume"){
+      menu.getElementsByTagName("img")[0].src = "/Menu_volume.png?"+Date.now();
+      menu_Volueme_adjustable = true;
+      document.getElementById("slider-vertical").style.display = "block";
+      document.getElementById("menu_title").style.display = "none";
+      document.getElementById("menu_owner").style.display = "none";
+      document.getElementById("sw6").style.display = "none";
+      document.getElementById("sw8").style.display = "none";
+      document.getElementById("sw10").style.display = "none";
+      document.getElementById("sw11").style.display = "none";
+    }
+    if (obj === "keypad_setting"){
+      menu_Keypad_settings = true;
+      menu.getElementsByTagName("img")[0].src = "/Menu_keypad_setting.png?"+Date.now();
+      document.getElementById("slider-vertical").style.display = "none";
+      document.getElementById("menu_title").style.display = "block";
+      document.getElementById("menu_owner").style.display = "block";
+      document.getElementById("sw6").style.display = "block";
+      document.getElementById("sw8").style.display = "block";
+      document.getElementById("sw10").style.display = "block";
+      document.getElementById("sw11").style.display = "block";
+    }
+  }else{
+    menu_Volueme_adjustable = false;
+    menu_Keypad_settings = false;
+    document.getElementById("slider-vertical").style.display = "none";
+    document.getElementById("menu_title").style.display = "none";
+    document.getElementById("menu_owner").style.display = "none";
+  }
+  menu.style.display = command === "show" ? "block" : "none";
+  menuVisible = !menuVisible;
+};
+
+const setMenuPosition_and_show = ({ top, left }) => {
+  //menu.style.left = `${left}px`;
+  //menu.style.top = `${top}px`;
+  var iframe = document.getElementById('foo');
+  if(iframe.contentDocument) {
+    // console.log("iframe.contentDocument");
+    var innerDoc = iframe.contentDocument || iframe.contentWindow.document;
+    var innerWindow = iframe.contentWindow;  
+    if (innerDoc.getElementsByClassName("mPS2id-target")[0]) {
+      // console.log("mPS2id-target");
+      var target_id = innerDoc.getElementsByClassName("mPS2id-target")[0].id;
+      var target_elem_parent = innerDoc.getElementById(target_id);
+      var project_id = target_elem_parent.id.split("section-")[1];
+      if (target_elem_parent.getElementsByClassName("title")[0] && target_elem_parent.getElementsByClassName("owner")[0]){
+        // it is a project section
+        // keep the target project number, when keypad text change, back from page refresh
+        doCookieSetup("last_target",target_id);
+        // console.log("title owner");
+        var project_title = target_elem_parent.getElementsByClassName("title")[0].innerText;
+        var project_owner = target_elem_parent.getElementsByClassName("owner")[0].innerText;
+        // console.log(project_id);
+        document.getElementById("menu_title").innerText = project_title;
+        document.getElementById("menu_owner").innerText = project_owner;
+        toggleMenu({obj:"keypad_setting",command:"show"});
+        menu.getElementsByTagName('input')[0].focus();
+        menu.getElementsByTagName('input')[4].value = project_id;
+        // project_keypad: keypad's value read from localstorage and set data into the element
+            // get array from localstorage
+            var project_keypad_setting_list_array = [];
+            var ls_project_keypad_list_origin = localStorage.getItem("project_keypad_list");
+            var ls_project_keypad_list_array = [];
+            if (ls_project_keypad_list_origin && JSON.parse(ls_project_keypad_list_origin) && JSON.parse(ls_project_keypad_list_origin).array) {
+                ls_project_keypad_list_array = JSON.parse(ls_project_keypad_list_origin).array;
+            }else{
+                ls_project_keypad_list_array = [];
+            }
+
+            if (ls_project_keypad_list_array) {
+                var keypad_setting = ls_project_keypad_list_array.forEach(function(e){
+                    if (e.id == project_id) {
+                      var keypad_setting_query_string = e.keypad_setting;
+                      // parsing query string
+                      var url_string = "http://dummy?" + keypad_setting_query_string;
+                      let githubURL = new URL(url_string);
+                      let params = githubURL.searchParams;
+                      for (let pair of params.entries()) {
+                        //console.log(`key: ${pair[0]}, value: ${pair[1]}`);
+                        // sw6:xx;sw8:yy
+                        document.getElementById(pair[0]).value = pair[1];
+                      }
+
+                    }
+                });
+            }
+
+      }
+    }else{
+      toggleMenu({obj:"volume",command:"show"});
+    }
+  }else{
+    toggleMenu({obj:"volume",command:"show"});
+  }
+
+  menu.focus();
+};
+
+const setMenuHide = () => {
+  //menu.style.left = `${left}px`;
+  //menu.style.top = `${top}px`;
+  var iframe = document.getElementById('foo');
+  if(iframe.contentDocument) {
+    // console.log("iframe.contentDocument");
+    var innerDoc = iframe.contentDocument || iframe.contentWindow.document;
+    var innerWindow = iframe.contentWindow;  
+    if (innerDoc.getElementsByClassName("mPS2id-target")[0]) {
+      // console.log("mPS2id-target");
+      var target_id = innerDoc.getElementsByClassName("mPS2id-target")[0].id;
+      var target_elem_parent = innerDoc.getElementById(target_id);
+      var project_id = target_elem_parent.id.split("section-")[1];
+      if (target_elem_parent.getElementsByClassName("title")[0] && target_elem_parent.getElementsByClassName("owner")[0]){
+        // it is a project section
+
+        toggleMenu("hide");
+        // parent.location.reload();
+      }
+    }else{
+      toggleMenu("hide");
+    }
+  }else{
+    toggleMenu("hide");
+  }
+
+  menu.focus();
+};
+
+window.onmessage = function(e){
+    if (e.data == 'showCheckDismiss') {
+      // console.log("showCheckDismiss received from:" + e.origin);
+      document.getElementById("menu_check").style.display="block";
+      document.getElementById("menu_dismiss").style.display="block";
+    }
+    // icon of bottomright for menu funtion indicator
+    if (e.data == 'showMenuKeyRight') {
+      document.getElementById("menu_key_right").style.display="block";
+    }
+};
+
+
+window.addEventListener("click", e => {
+
+
+  //
+  if (menuVisible) {
+    toggleMenu({obj:"",command:"hide"});
+    parent.location.reload();
+  }
+});
+
+// menuOption.addEventListener("click", e => {
+//   console.log("mouse-option", e.target.innerHTML);
+//   //if (menuVisible) toggleMenu("hide");
+// });
+// mouse right click right-click
+window.addEventListener("contextmenu", e => {
+  e.preventDefault();
+
+  var X_action = false;
+
+  // test if came back from these pages, bottomright key is "X" in these pages.
+  try {
+    if (window.frames[0].location.toString().indexOf("studio_settings.html") > -1) {
+      parent.location.reload();
+      X_action = true;
+    } else if (window.frames[0].location.toString().indexOf("wifi_settings.html") > -1) {
+      parent.location.reload();
+      X_action = true;
+    } else if (window.frames[0].location.toString().indexOf("wifi.py") > -1) {
+      parent.location.reload();
+      X_action = true;
+    } else {
+    }
+  }
+  catch (e) {
+
+  }
+  
+  if (X_action == false) {  
+    const origin = {
+      left: e.pageX,
+      top: e.pageY
+    };
+    if (!menuVisible) {
+      setMenuPosition_and_show(origin);
+    }else{
+      setMenuHide();
+      // toggleMenu("hide");
+    }
+  }
+  //console.log(document.getElementById("foo").contentWindow.location.toString());
+
+  //
+  //
+  return false;
+});
+
+//
+$(window).load(function() {
+  // Animate loader off screen
+  // $(".se-pre-con").fadeOut("slow");;
+  $("body").css("overflow", "hidden");
+  
+  if (isNaN(system_volume)) {
+    doCookieSetup("volume","100");
+  }
+
+  system_volume = parseInt(getCookie("volume"));
+  send_volume_set(system_volume);
+
+  $("#slider-vertical").slider('value',system_volume);
+  
+  document.getElementById("foo").src="/scratchboy.html?v="+Date.now();
+  document.getElementById("menu_check").src="Menu_check.png?v="+Date.now();
+  document.getElementById("menu_check").style.display="none";
+  document.getElementById("menu_dismiss").src="Menu_dismiss.png?v="+Date.now();
+  document.getElementById("menu_dismiss").style.display="none";
+  document.getElementById("menu_key_right").src="Menu_key_right.png?v="+Date.now();
+  document.getElementById("menu_key_right").style.display="none";
+
+   var xhr = new XMLHttpRequest();
+    xhr.open('GET', '/cgi-bin/wifi_status.lua');
+    xhr.responseType = 'json';
+    xhr.onerror = function(e) {
+      // console.log("error");
+    };
+    xhr.onloadend = function(e) {
+        if(xhr.status == 404) {
+      //   console.log("404");      
+        }
+    };
+    xhr.onload = function(e) {
+      let request = e.target;
+      if(request.status === 200) {
+        // console.log("wifi_status responsed");
+        let keywords = request.response;
+        if(keywords.length !== 0) {
+          console.log(keywords.ssid);
+          console.log(keywords.ipaddr);
+          console.log(keywords.quality);
+          document.getElementById('ssid').innerHTML = keywords.ssid;
+          document.getElementById('ipaddr').innerHTML = keywords.ipaddr;
+          document.getElementById('wifi_icon_header').style.display = "block";
+          document.getElementById('ssid').style.display = "block";
+          document.getElementById('ipaddr').style.display = "block";
+          document.getElementById('wifi_icon_header').style.filter = "invert(100%)"
+          document.getElementById('ssid').style.filter = "invert(100%)"
+          document.getElementById('ipaddr').style.filter = "invert(100%)"
+        }
+      }
+    };
+    xhr.send();
+});
+
+
+
+  </script>
+  </body>
+  </html>
+  

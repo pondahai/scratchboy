@@ -1,0 +1,13 @@
+[Unit]
+Description=Logo Wav
+DefaultDependencies=no
+After=local-fs.target
+
+
+[Service]
+ExecStart=/usr/bin/aplay -D softvol /home/pi/Connect.wav
+StandardInput=tty
+StandardOutput=tty
+
+[Install]
+WantedBy=sysinit.target

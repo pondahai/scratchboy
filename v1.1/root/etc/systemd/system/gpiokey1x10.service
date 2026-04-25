@@ -1,0 +1,13 @@
+[Unit]
+Description=scratch boy 1x10 keypad driver
+
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c "HOME=/home/pi DISPLAY=:0 python3 /home/pi/gpiokey1x10.py &"
+ExecStop=/bin/sh -c "kill -9 `pgrep gpiokey1x10`"
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+Alias=gpiokey1x10.service

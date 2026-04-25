@@ -1,0 +1,186 @@
+32u4
+使用一塊arduino先燒錄arudinoASP
+就可以利用arduino板子上的ISP_2x3端子對scratchboy的32u4進行燒錄
+但是ISP上的RESET必須另外從arduino的10腳跳線過來
+接線接好之後
+點選arduino IDE選單中的「燒錄Bootloader」
+先對scratchboy的32u4燒錄Bootloader
+燒錄成功之後（Bootloader預設會讓scratchboy的32u4的LED會一閃一閃）
+就可以將scratchboy 32u4程式打開，並且依照一般arduino上傳步驟，將程式上傳
+scratcboy 32u4的程式通電會蜂鳴器會叫一聲
+
+用最小raspbian製作sd card
+開機後 跑 raspi-config
+#raspi-config
+#設定hostname
+scratchboy
+
+#設定密碼，避免使用預設密碼
+
+#設定WiFi 帳密, country=TW
+
+#開啟ssh
+
+#以下不確定是否需要。>>>經測試，需要auto login。否則不會自動啟動。<<<
+設定console auto login
+
+
+#如果在前面無法用raspi-config做無線網路設定，則採以下步驟
+#在 /etc/wpa_supplicant/wpa_supplicant.conf 添加
+ctrl_interface=/var/run/wpa_supplicant
+update_config=1
+country=TW
+
+network={
+  ssid="無線名稱"
+  psk="密碼"
+}
+
+#可以將sdcard掛載到PC，可以看到一個boot資料夾，把wpa_supplicant.conf放在裡面，這樣rasp開機的時候就會自動吃進去並且設定完成wifi連線(20200224測試，在最小安裝情況下無法啟動無線網路，此招無效，必須外接螢幕鍵盤以及有線網路進行設定)
+
+執行 sudo reboot
+測試網路是否聯通
+
+開啟vnc (等網路連通之後才開得起來，因為要安裝套件)(非必要)
+
+sudo apt update
+sudo apt upgrade
+
+###
+修改 swapsize
+/etc/dphys-swapfile
+增大swapsize=2048
+重啟
+sudo service dphys-swapfile restart
+檢查
+swapon -s
+
+#相依套件安裝
+###
+最小xwindow安裝及相關套件安裝
+此為matchbox-window-manager配置
+啟動xwindow必須依賴 startx
+sudo apt-get install --no-install-recommends xserver-xorg libgles2-mesa-dev xorg-dev  matchbox-window-manager 
+###
+sudo apt install xinit xterm xbindkeys lighttpd dunst chromium-browser fbi cmake python3-uinput python3-distutils python3-rpi.gpio python3-pip scrot python3-tk python3-dev python3-pil libnotify-bin lua-wsapi plymouth-themes
+
+#實驗性(取消)原本是為了本地執行，後來用打包方式實現了
+#sudo apt install squid
+
+#python 相關安裝
+pip3 install setuptools
+pip3 install Pillow
+pip3 install python3-xlib
+pip3 install pyautogui
+
+#安裝 retropie
+https://github.com/RetroPie/RetroPie-Setup/wiki/Manual-Installation
+#隱藏retropie configuration選單
+
+
+
+#root
+把root.tar放到根目錄解開，注意要使用o參數，避免解壓縮時使用壓縮來源的owner（來源owner污染）
+tar xvof root.tar 
+20220321 這次變成xvf依舊 但是改成尾巴加上 --no-same-owner
+
+把fbcp-ili9341.tar放在/home/pi，解開，根據目標調整編譯參數，編譯，放著不要搬位置
+build frcp...
+
+# 3B+ DSPI_BUS_CLOCK_DIVISOR=6
+# 3B DSPI_BUS_CLOCK_DIVISOR=13
+
+cd build/
+
+#WAVESHARE35B_ILI9486=ON
+cmake -DARMV8A=ON -DDISPLAY_BREAK_ASPECT_RATIO_WHEN_SCALING=ON -DWAVESHARE35B_ILI9486=ON -DUSE_DMA_TRANSFERS=ON -DSTATISTICS=0 -DSPI_BUS_CLOCK_DIVISOR=13 -DDISPLAY_ROTATE_180_DEGREES=1 ..
+make clean
+make -j
+
+## 關於 DSPI_BUS_CLOCK_DIVISOR
+DSPI_BUS_CLOCK_DIVISOR需參照core_freq來決定
+有關樹莓派core_freq參照：
+https://www.raspberrypi.org/documentation/configuration/config-txt/overclocking.md
+raspi 4b : DSPI_BUS_CLOCK_DIVISOR=8 or 10 
+經過測試，13才是穩定值，否則大規模畫面變動會跳
+後來，打開ALWAYS_INTERLACING以及THROTTLE_INTERLACING之後畫面跳動問題就沒有了
+在scratchboy v1.4 DSPI_BUS_CLOCK_DIVISOR必須是11否則畫面會花
+
+#ILI9488
+cmake -DILI9486L=ON -DGPIO_TFT_DATA_CONTROL=24 -DGPIO_TFT_RESET_PIN=25 -DARMV8A=ON -DUSE_DMA_TRANSFERS=ON -DSTATISTICS=0 -DGPIO_TFT_BACKLIGHT=13 -DDISPLAY_ROTATE_180_DEGREES=1 -DSPI_BUS_CLOCK_DIVISOR=11 .. 
+
+../config.h 
+打開 #define NO_THROTTLING
+打開 #define USE_GPU_VSYNC
+打開 #define ALWAYS_INTERLACING
+打開 #define THROTTLE_INTERLACING
+打開 #define BACKLIGHT_CONTROL
+
+#在fbcp源碼fbcp-ili9341.cpp 中將
+          uint16_t r = (pixel >> 8) & 0xFC;
+          uint16_t g = (pixel >> 3) & 0xF8;
+          uint16_t b = (pixel << 3) & 0xFC;
+          ((uint8_t*)data)[0] = r | (r >> 5); // On red and blue color channels, need to expand 5 bits to 6 bits. Do that by du$
+          ((uint8_t*)data)[1] = g;
+          ((uint8_t*)data)[2] = b | (b >> 5);
+
+# 改為
+          uint16_t r = (pixel >> 10) & 0x03e;
+          uint16_t g = (pixel >> 5) & 0x03f;
+          uint16_t b = (pixel << 1) & 0x03e;
+          
+          ((uint8_t*)data)[0] = r;
+          ((uint8_t*)data)[1] = g;
+          ((uint8_t*)data)[2] = b;
+#在fbcp源碼 config.h
+#打開
+define BACKLIGHT_CONTROL
+#遮掉
+#define TURN_DISPLAY_OFF_AFTER_USECS_OF_INACTIVITY (1 * 60 * 1000000)
+
+make clean
+make -j
+
+#打開需要用到的程式的sudo權限給www-data
+sudo visudo
+#加入以下
+www-data ALL=NOPASSWD: /sbin/iwlist
+www-data ALL=NOPASSWD: /sbin/ifup
+www-data ALL=NOPASSWD: /sbin/ifdown
+www-data ALL=NOPASSWD: /bin/cp
+www-data ALL=NOPASSWD: /usr/bin/killall
+www-data ALL=NOPASSWD: /usr/bin/amixer
+www-data ALL=NOPASSWD: /bin/systemctl
+www-data ALL=NOPASSWD: /sbin/wpa_cli
+www-data ALL=NOPASSWD: /bin/mv
+www-data ALL=NOPASSWD: /bin/chown
+www-data ALL=NOPASSWD: /bin/chmod
+www-data ALL=NOPASSWD: /bin/rm
+
+# root覆蓋後 需要改 ~/ 底下檔案的所有檔案為 pi:pi
+### root覆蓋後需重新開機 (hostname有變動)
+
+sudo systemctl enable fbcp.service 
+sudo systemctl enable logo-sound.service 
+sudo systemctl enable gpiokey1x8.service
+
+#安裝i2s driver
+# https://github.com/adafruit/Raspberry-Pi-Installer-Scripts
+curl -sS https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/i2samp.sh | bash 
+
+#軟體音量調整
+#需創建 ~/.asoundrc 已經包含在root.tar裡面了
+#https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/pi-i2s-tweaks
+
+限制lighttpd對外連線
+在 /etc/lighttpd/lighttpd.conf 加入
+$HTTP["remoteip"] != "127.0.0.1" {
+  url.access-deny = ( "" )
+}
+
+#plymouth, 設定檔在 /usr/share/plymouth/themes/scratchboy
+sudo plymouth-set-default-theme scratchboy
+
+#raspberry 4 關閉第二個hdmi
+vcgencmd display_power 0 7
+

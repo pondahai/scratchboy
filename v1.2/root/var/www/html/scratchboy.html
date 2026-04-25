@@ -1,0 +1,1066 @@
+
+
+
+
+<!DOCTYPE HTML>
+
+<!--[if IE 8 ]><html lang="en" class="ie8"><![endif]-->
+
+<!--[if IE 9 ]><html lang="en" class="ie9"><![endif]-->
+
+<!--[if (gt IE 9)|!(IE)]><!-->
+
+<html lang="en">
+
+<!--<![endif]-->
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>Page Scroll to id - jQuery plugin demo</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- stylesheet for demo and examples -->
+
+    <link rel="stylesheet" href="style.css?v=1">
+
+    <!--[if lt IE 9]>
+
+    <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+
+    <script src="http://css3-mediaqueries-js.googlecode.com/svn/trunk/css3-mediaqueries.js"></script>
+
+    <![endif]-->
+
+    
+
+    <style>
+
+        body{ -ms-touch-action: none; touch-action: none; } /* optional for touch/pointer events */
+
+
+
+        /* aside indicators */
+
+        #sections-bullets{
+
+            position: fixed;
+
+            right: 2em;
+
+            height: auto;
+
+            top: 50%;
+
+            transform: translateY(-50%);
+
+        }
+
+        
+
+        .section-bullet{
+
+            display: block;
+
+            position: relative;
+
+            width: 9px;
+
+            height: 9px;
+
+            border-radius: 100%;
+
+            background: #fff;
+
+            margin: 12px auto;
+
+            opacity: .6;
+
+        }
+
+        
+
+        .section-bullet:hover, .section-bullet.mPS2id-highlight{
+
+            opacity: 1;
+
+            background: #e6842c;
+
+        }
+
+        /* preload gif animate */
+            .no-js #loader { display: none;  }
+            .js #loader { display: block; position: absolute; left: 100px; top: 0; }
+            .se-pre-con {
+                position: fixed;
+                left: 0px;
+                top: 0px;
+                width: 100%;
+                height: 100%;
+                z-index: 9999;
+                background: url(/Preloader_11.gif) center no-repeat #fff;
+            }
+
+        /*  Ripple */
+
+        .ripple {
+          width: 0;
+          height: 0;
+          border-radius: 50%;
+          background: rgba(255, 0, 255, 0.4);
+          transform: scale(0);
+          position: absolute;
+          opacity: 1;
+        }
+        .rippleEffect {
+            animation: rippleDrop .6s linear;
+        }
+
+        @keyframes rippleDrop {
+          100% {
+            transform: scale(2);
+            opacity: 0;
+          }
+        }
+
+        .column {
+          float: left;
+        }
+
+        .left, .right {
+            height: 423px;
+            width: 12%;
+        }
+        .middle {
+          width: 76%;
+        }
+        /* Clear floats after the columns */
+        .row:after {
+          content: "";
+          display: table;
+          clear: both;
+        }
+    </style>
+
+    
+
+</head>
+
+
+
+<body>
+<div id="se-pre-con" class="se-pre-con"></div>
+
+    <header>
+
+        <img src="Title.png" class="center"/>
+
+    </header>
+
+
+
+    <nav id="navigation-menu" hidden>
+        <ul id="list" >
+            <li ><a href="#section-0" rel="m_PageScroll2id">Section 0</a></li>
+            <li ><a href="#section-1" rel="m_PageScroll2id">Section 1</a></li>
+        </ul>
+    </nav>
+
+
+    <div id="content">
+        <section id="section-0" >
+            <div id="content">
+            <br>
+            
+            <a href="/studio_settings.html/?v=0">
+                <div class="row" style="height:400px;">
+                    <div class="column left" style="width:80px;">&nbsp; 
+                    	<img src="/Menu_note_left_01.png" style="top:10%;position: absolute;">
+                    	<img src="/Menu_key_left.png" style="top:80%;position: absolute;">
+                    </div>
+                    <div class="column middle" style="width:529px;">
+                    	<img id="menu_element" src="/settings_icon.png">
+                    </div>
+                    <div class="column right" style="width:80px;">
+                    	<img src="" style="top:80%;position: absolute;">
+                    </div>
+                </div>
+            </a>
+                
+        </div>
+    </section>
+        <section id="section-1" >
+            <div id="content">
+            <br>
+            <a href="/wifi_settings.html/?v=0" onclick="loading_animate()">
+                 <div class="row" style="height:400px;">
+                    <div class="column left" style="width:80px;">&nbsp; 
+                    	<img src="/Menu_note_left_02.png" style="top:10%;position: absolute;">
+                    	<img src="/Menu_key_left.png" style="top:80%;position: absolute;">
+                    </div>
+                    <div class="column middle" style="width:529px;">
+                    	<img id="menu_element" src="/wifi_icon.png">
+                    </div>
+                    <div class="column right" style="width:80px;">
+                    	<img src="" style="top:80%;position: absolute;">
+                    </div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+
+    </div>
+
+    
+    <footer>
+
+        <p>Thanks For: Page Scroll to id - jQuery plugin by <a href="http://manos.malihu.gr">malihu</a>. Plugin homepage: <a href="http://manos.malihu.gr/page-scroll-to-id">http://manos.malihu.gr/page-scroll-to-id</a>.</p>
+
+    </footer>
+
+
+
+    <!-- Google CDN jQuery with fallback to local -->
+
+    <!-- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script> -->
+
+    <!-- <script>window.jQuery || document.write('<script src="js/jquery-3.1.0.min.js"><\/script>')</script> -->
+    <script src="/jquery-2.2.4.min.js"></script>
+    <script src="/jquery-ui.min.js"></script>
+
+    <!-- Page Scroll to id plugin -->
+
+    <script src="/jquery.malihu.PageScroll2id.min.js"></script>
+    <script src="/cookie.js"></script>
+
+<script>
+  $("body").click(function (e) {
+  
+  // Remove any old one
+  $(".ripple").remove();
+
+  // Setup
+  var posX = $(this).offset().left,
+      posY = $(this).offset().top,
+      buttonWidth = $(this).width(),
+      buttonHeight =  $(this).height();
+  
+  // Add the element
+  $(this).prepend("<span class='ripple'></span>");
+
+  
+ // Make it round!
+  if(buttonWidth >= buttonHeight) {
+    buttonHeight = buttonWidth;
+  } else {
+    buttonWidth = buttonHeight; 
+  }
+  
+  // Get the center of the element
+  var x = e.pageX - posX - buttonWidth / 2;
+  var y = e.pageY - posY - buttonHeight / 2;
+  
+ 
+  // Add the ripples CSS and start the animation
+  $(".ripple").css({
+    width: buttonWidth,
+    height: buttonHeight,
+    top: y + 'px',
+    left: x + 'px'
+  }).addClass("rippleEffect");
+});
+</script>   
+<script>
+
+    function show4KeysOnProjectList(project_id) {
+        // project_keypad: value read from localstorage and set data into the element
+            // get array from localstorage
+            var project_keypad_setting_list_array = [];
+            var ls_project_keypad_list_origin = localStorage.getItem("project_keypad_list");
+            var ls_project_keypad_list_array = [];
+            if (ls_project_keypad_list_origin && JSON.parse(ls_project_keypad_list_origin) && JSON.parse(ls_project_keypad_list_origin).array) {
+                ls_project_keypad_list_array = JSON.parse(ls_project_keypad_list_origin).array;
+            }else{
+                ls_project_keypad_list_array = [];
+            }
+
+            var div = document.createElement('div');
+
+            if (ls_project_keypad_list_array) {
+                var keypad_setting = ls_project_keypad_list_array.forEach(function(e){
+                    if (e.id == project_id) {
+                      var keypad_setting_query_string = e.keypad_setting;
+                      
+                      var url_string = "http://dummy?" + keypad_setting_query_string;
+                      let githubURL = new URL(url_string);
+                      let params = githubURL.searchParams;
+                      for (let pair of params.entries()) {
+                        //console.log(`key: ${pair[0]}, value: ${pair[1]}`);
+                        // sw6:xx;sw8:yy
+                        var font = document.createElement('font');
+                        font.color = "white";
+                        font.size = 4;
+                        if(pair[0] == "sw6") {
+                            font.id = project_id + "sw6";
+                            font.setAttribute("style", "top:29%;left:89.7%;position: absolute;");
+                        }
+                        if(pair[0] == "sw8") {
+                            font.id = project_id + "sw8";
+                            font.setAttribute("style", "top:23.5%;left:93.5%;position: absolute;");
+                        }
+                        if(pair[0] == "sw10") {
+                            font.id = project_id + "sw10";
+                            font.setAttribute("style", "top:35%;left:93.4%;position: absolute;");
+                        }
+                        if(pair[0] == "sw11") {
+                            font.id = project_id + "sw11";
+                            font.setAttribute("style", "top:29.4%;left:97.3%;position: absolute;");
+                        }
+                        font.innerHTML = pair[1];
+                        div.appendChild(font);
+                      }
+                    }
+                });
+            }
+
+            return div;
+    }
+
+    function BuildLocalProjectList() {
+                // read list from cookie
+                // var project_list_text = getCookie("project_list");
+                var project_list_array = [];
+                // read list from localstorage
+                var ls_project_list_origin = localStorage.getItem("project_list");
+                var ls_project_list_array = [];
+                if(ls_project_list_origin && JSON.parse(ls_project_list_origin) && JSON.parse(ls_project_list_origin).array) {
+                    ls_project_list_array = JSON.parse(ls_project_list_origin).array;
+                }
+                //  keypad settings read from localStorage
+                    var project_keypad_setting_list_array = [];
+                    var ls_project_keypad_list_origin = localStorage.getItem("project_keypad_list");
+                    var ls_project_keypad_list_array = [];
+                    if (ls_project_keypad_list_origin && JSON.parse(ls_project_keypad_list_origin) && JSON.parse(ls_project_keypad_list_origin).array) {
+                        ls_project_keypad_list_array = JSON.parse(ls_project_keypad_list_origin).array;
+                    }else{
+                        ls_project_keypad_list_array = [];
+                    }
+
+                
+                if (ls_project_list_array != null) {
+                    // project_list = JSON.parse(decodeURIComponent(project_list_text.replace(/%u/g, '%25u')));
+                    project_list_array = ls_project_list_array;
+                    var ul = document.getElementById('list');
+                    for(var key in project_list_array) {
+                        var projectID = project_list_array[key].id;
+                        var title = project_list_array[key].title;
+                        var owner = project_list_array[key].owner;
+                        var span_title = document.createElement('span');
+                        var span_owner = document.createElement('span');
+                        span_title.innerHTML = title;
+                        span_owner.innerHTML = owner;
+                        //console.log(project_list["array"][key]);
+                        //console.log("key:" + key);
+                        //console.log("project_list_array:" + project_list_array.length);
+
+                        var li = document.createElement('li');
+                        ul.appendChild(li);
+                        li.innerHTML += "<a href=\"#section-"+project_list_array[key].id+"\" rel=\"m_PageScroll2id\">Section "+project_list_array[key].id+"</a>";
+                        var section = document.createElement('section');
+                        var div = document.createElement('div');
+                        var a = document.createElement('a');
+                        var img = document.createElement('img');
+                        a.href = "/"+project_list_array[key].id+".html";
+                        a.onclick = loading_animate;
+                        a.id = "projectLink";
+                        img.src =  "/"+project_list_array[key].id+"_144x108.png";
+                        img.id = "menu_element";
+
+                        //  if keypad setting not exist then build it
+                        if (ls_project_keypad_list_array) {
+                            project_keypad_setting_list_array = ls_project_keypad_list_array;
+                        }
+                        var keypad_setting_found = false;
+                        if (project_keypad_setting_list_array) {
+                            var keypad_setting = project_keypad_setting_list_array.forEach(function(e){
+                                if (e.id == projectID) {
+                                    keypad_setting_found=keypad_setting_found|true;
+
+                                }
+                            });
+                        }
+                        if (keypad_setting_found == false) {
+                            var this_project_keypad_setting = {
+                               "id" : projectID,
+                               "keypad_setting" : "sw6=␣&sw8=⇧&sw10=x&sw11=1"
+                            };
+                            project_keypad_setting_list_array.push(this_project_keypad_setting);
+                        }
+
+                        var div_row = document.createElement('div');
+                        var div_left = document.createElement('div');
+                        var div_middle = document.createElement('div');
+                        var div_right = document.createElement('div');
+                        var img_left = document.createElement('img');
+                        var img_right = document.createElement('img');
+
+                        var img_left_middle = document.createElement('img');
+                        var img_right_middle = document.createElement('img');
+                        
+                        if ((parseInt(key,10)+1) == project_list_array.length) {
+                        	img_left_middle.src = "/Menu_note_left_last.png?"+Date.now();
+                        }else{
+                        	img_left_middle.src = "/Menu_note_left.png?"+Date.now();
+						}
+                        img_right_middle.src = "/Menu_note_right.png?"+Date.now();
+                        img_left_middle.setAttribute("style", "top:10%;position: absolute;");
+                        img_right_middle.setAttribute("style", "top:22%;right:0px;position: absolute;");
+
+                        img_left.src = "/Menu_key_left.png?"+Date.now();
+                        img_right.src = "/Menu_key_right.png?"+Date.now();
+                        img_left.setAttribute("style", "top:77%;position: absolute;");
+                        img_right.setAttribute("style", "top:77%;right:-5px;position: absolute;");
+                        div_row.setAttribute("class", "row");
+                        div_left.setAttribute("class", "column left");
+                        div_middle.setAttribute("class", "column middle");
+                        div_right.setAttribute("class", "column right");
+
+                        div_left.appendChild(img_left_middle);
+                        div_right.appendChild(img_right_middle);
+                        div_right.appendChild(show4KeysOnProjectList(projectID));
+
+                        div_left.appendChild(img_left);
+                        div_right.appendChild(img_right);
+                        div_left.appendChild(document.createElement('br'));
+                        div_left.appendChild(document.createElement('br'));
+                        div_middle.appendChild(img);
+
+                        div_row.appendChild(div_left);
+                        div_row.appendChild(div_middle);
+                        div_row.appendChild(div_right);
+                        a.appendChild(div_row);
+
+                        div.id = "content";
+                        section.id = "section-"+project_list_array[key].id;
+                        span_title.setAttribute("style", "left:12%;position: absolute;");
+                        span_title.setAttribute("class", "title");
+                        span_owner.setAttribute("style", "left:12%;position: absolute;");
+                        span_owner.setAttribute("class", "owner");
+                        div.appendChild(span_title);
+                        div.appendChild(document.createElement('br'));
+                        div.appendChild(span_owner);
+                        div.appendChild(document.createElement('br'));
+
+                        div.appendChild(a);
+
+                        section.appendChild(div);
+                        document.getElementById("content").appendChild(section);
+                    }
+                    document.getElementById("navigation-menu").appendChild(ul);
+                    //  keypad settings write back
+                    if (project_keypad_setting_list_array) {
+                        var json_keypad_setting = {"array":project_keypad_setting_list_array};
+                        localStorage.setItem("project_keypad_list",JSON.stringify(json_keypad_setting));
+                    }
+                }        
+    }
+
+    var result_div = document.createElement('div');
+    var html='';
+    var xhr = new XMLHttpRequest();
+    var studio_id = getCookie("studio_id");
+    if (studio_id != null) {
+    xhr.open('GET', 'https://scratch.mit.edu/site-api/projects/in/'+studio_id+'/1/');
+    xhr.responseType = 'blob';
+    xhr.onerror = function(e) {
+      // console.log("error");
+      BuildLocalProjectList();
+    };
+    xhr.onloadend = function(e) {
+        if(xhr.status == 404) {
+      //   console.log("404");
+      
+            BuildLocalProjectList();
+        }
+    };
+    xhr.onload = function(e) {
+            if (this.status === 200) {
+                var blob = this.response;
+                var reader = new FileReader();
+                reader.onload = function() {
+                    //
+                    html = reader.result;
+                    result_div.innerHTML=html;
+                    var projects = result_div.getElementsByClassName("project");
+                    var ul = document.getElementById('list');
+                    // read list from cookie
+                    // var project_list_text = getCookie("project_list");
+                    // read packager list from localStorage
+                    var project_list_array = [];
+                    var ls_project_list_origin = localStorage.getItem("project_list");
+                    var ls_project_list_array = [];
+                    if(ls_project_list_origin && JSON.parse(ls_project_list_origin) && JSON.parse(ls_project_list_origin).array) {
+                        ls_project_list_array = JSON.parse(ls_project_list_origin).array;
+                    }
+                    // read keypad settings list from localStorage
+                    var project_keypad_setting_list_array = [];
+                    var ls_project_keypad_list_origin = localStorage.getItem("project_keypad_list");
+                    var ls_project_keypad_list_array = [];
+                    if (ls_project_keypad_list_origin && JSON.parse(ls_project_keypad_list_origin) && JSON.parse(ls_project_keypad_list_origin).array) {
+                        ls_project_keypad_list_array = JSON.parse(ls_project_keypad_list_origin).array;
+                    }else{
+                        ls_project_keypad_list_array = [];
+                    }
+
+                     // var sections=""
+                    for(i=0;i<projects.length;i++){
+                        var projectID = projects[i].getAttributeNode("data-id").value;
+                        // console.log(projectID);
+                        var a_title = projects[i].getElementsByClassName("title")[0];
+                        var a_owner = projects[i].getElementsByClassName("owner")[0];
+                        var li = document.createElement('li');
+                        ul.appendChild(li);
+                        li.innerHTML += "<a href=\"#section-"+projectID+"\" rel=\"m_PageScroll2id\">Section "+projectID+"</a>";
+
+                        //sections += "<section  id=\"section-"+(i+2)+"\"><div class=\"content\"><a href=\"https://scratch.mit.edu/projects/"+projectID+"/embed\"><img width=\"100%\" src=\"https://cdn2.scratch.mit.edu/get_image/project/"+projectID+"_320x240.png\"></a><br>"+title+owner+"</div></section>"
+                        var section = document.createElement('section');
+                        //var textnode = document.createHtmlNode("<br>"+title+owner);
+                        var div = document.createElement('div');
+                        var a = document.createElement('a');
+                        var img = document.createElement('img');
+                        a.href = "https://scratch.mit.edu/projects/"+projectID+"/embed";
+                        a.onclick = loading_animate;
+                        a.id = "projectLink";
+                        img.src =  "https://cdn2.scratch.mit.edu/get_image/project/"+projectID+"_144x108.png";
+                        img.id = "menu_element";
+                        var font = document.createElement('font');
+                        font.color = "green";
+                        font.innerHTML = "&#10004;";
+                        font.size="10";
+                        var div_packagerSwitch = document.createElement('div');
+                        div_packagerSwitch.id = "packagerSwitch";
+                        div_packagerSwitch.appendChild(font);
+                       if (ls_project_list_array) {
+                            // project_list = JSON.parse(decodeURIComponent(project_list_text.replace(/%u/g, '%25u')));
+                            project_list_array = ls_project_list_array;
+                        }
+                        //
+                        var found = false;
+                        if (project_list_array ) {
+                            var display_switch = project_list_array.forEach(function(e){
+                                if (e.id==projectID) found=found|true;
+                            });
+                        }
+                        if (found == false) {
+                            div_packagerSwitch.setAttribute("hidden","");
+                        }
+                        //
+
+                        // if keypad setting not exist then build it
+                        if (ls_project_keypad_list_array) {
+                            project_keypad_setting_list_array = ls_project_keypad_list_array;
+                        }
+                        var keypad_setting_found = false;
+                        if (project_keypad_setting_list_array) {
+                            var keypad_setting = project_keypad_setting_list_array.forEach(function(e){
+                                if (e.id == projectID) {
+                                    keypad_setting_found=keypad_setting_found|true;
+
+                                }
+                            });
+                        }
+                        if (keypad_setting_found == false) {
+                            var this_project_keypad_setting = {
+                               "id" : projectID,
+                               "keypad_setting" : "sw6=␣&sw8=⇧&sw10=x&sw11=1"
+                            };
+                            project_keypad_setting_list_array.push(this_project_keypad_setting);
+                        }
+
+                        //
+                        var br = document.createElement('br');
+                        var div_row = document.createElement('div');
+                        var div_left = document.createElement('div');
+                        var div_middle = document.createElement('div');
+                        var div_right = document.createElement('div');
+                        var img_left = document.createElement('img');
+                        var img_right = document.createElement('img');
+
+                        var img_left_middle = document.createElement('img');
+                        var img_right_middle = document.createElement('img');
+                        if ((i+1) == projects.length) {
+                        	img_left_middle.src = "/Menu_note_left_last_packager.png?"+Date.now();
+                        }else{
+                        	img_left_middle.src = "/Menu_note_left_packager.png?"+Date.now();
+						}
+                        img_right_middle.src = "/Menu_note_right.png?"+Date.now();
+                        img_left_middle.setAttribute("style", "top:10%;position: absolute;");
+                        img_right_middle.setAttribute("style", "top:22%;right:0px;position: absolute;");
+
+                        img_left.src = "/Menu_key_left.png?"+Date.now();
+                        img_right.src = "/Menu_key_right.png?"+Date.now();
+                        img_left.setAttribute("style", "top:77%;position: absolute;");
+                        img_right.setAttribute("style", "top:77%;right:-5px;position: absolute;");
+                        div_row.setAttribute("class", "row");
+                        div_left.setAttribute("class", "column left");
+                        div_middle.setAttribute("class", "column middle");
+                        div_right.setAttribute("class", "column right");
+                        
+                        div_left.appendChild(img_left_middle);
+                        div_right.appendChild(img_right_middle);
+
+                        div_left.appendChild(img_left);
+                        div_right.appendChild(img_right);
+                        div_right.appendChild(show4KeysOnProjectList(projectID));
+                        div_left.appendChild(br);
+                        div_left.appendChild(br);
+
+                        div_packagerSwitch.setAttribute("style", "left:5%;top:55%;position: absolute;text-shadow: 4px 0 0 #fff, -4px 0 0 #fff, 0 4px 0 #fff, 0 -4px 0 #fff, 2px 2px #fff, -2px -2px 0 #fff, 2px -2px 0 #fff, -2px 2px 0 #fff;");
+                        div_left.appendChild(div_packagerSwitch);
+                        div_middle.appendChild(img);
+
+                        div_row.appendChild(div_left);
+                        div_row.appendChild(div_middle);
+                        div_row.appendChild(div_right);
+                        a.appendChild(div_row);
+                        //img.height = $(window).height()*0.9;
+                        //img.setAttribute("width","90%");
+                        //a.appendChild(font);
+                        //a.appendChild(img);
+                        
+                        div.id = "content";
+                        section.id = "section-"+projectID;
+                        a_title.setAttribute("style", "left:12%;position: absolute;");
+                        a_owner.setAttribute("style", "left:12%;position: absolute;");
+                        
+                        div.appendChild(a_title);
+                        div.appendChild(document.createElement('br'));
+                        div.appendChild(a_owner);
+                        div.appendChild(document.createElement('br'));
+                        //div.innerHTML = "<br>"+title+owner+"<br>";
+                        div.appendChild(a);
+                        //div.appendChild(textnode);
+                        section.appendChild(div);
+                        //console.log(section);
+                        document.getElementById("content").appendChild(section);
+                    }
+                    // console.log(ul);
+                    // console.log(sections);
+                    document.getElementById("navigation-menu").appendChild(ul);
+
+                    // project_keypad_list write back
+                    if (project_keypad_setting_list_array) {
+                        var json_keypad_setting = {"array":project_keypad_setting_list_array};
+                        localStorage.setItem("project_keypad_list",JSON.stringify(json_keypad_setting));
+                    }
+
+                    // var project = Array.prototype.slice.call(projects);
+                    // //alert(inputList.length);
+                    // project.forEach(function(data) {
+                    //  console.log(data);
+                    //  console.log(data.getElementsByClassName("title").innerHTML)
+                    //  console.log(data.getElementsByClassName("owner").innerHTML)
+                    // });
+                    
+            //      div.innerHTML=html
+            //      div.querySelectorAll("li").forEach(function(data) {
+            //          console.log(data.getAttributeNode("data-id").value);
+        //              console.log(data.)
+                    // });
+                };
+                reader.readAsText(blob);
+            }else{
+                // response status is not 200
+                BuildLocalProjectList();
+
+            }
+        };
+    xhr.send();
+}
+    </script>
+
+    <script>
+
+        (function($){
+
+            $(window).on("load",function(){
+
+                
+
+                /* Page Scroll to id fn call */
+
+                $("a[rel='m_PageScroll2id']").mPageScroll2id({
+
+                    scrollSpeed: 200
+
+                    ,scrollEasing:"easeOutQuint"
+
+                    ,liveSelector:"a[rel='m_PageScroll2id']"
+
+                });
+
+                
+
+            });
+
+        })(jQuery);
+
+    </script>
+
+    
+
+    <!-- mousewheel, keyboard, touch functionality -->
+
+    <script>
+
+        (function($){
+
+            $(window).on("load",function(){
+
+                
+
+                if(!$(document).data("mPS2id")){
+
+                    console.log("Error: 'Page scroll to id' plugin not present or activated. Please run the code after plugin is loaded.");
+
+                    return;
+
+                }
+
+                
+
+                $(document).data("mPS2idExtend",{
+
+                    selector:"#navigation-menu ._mPS2id-h",
+
+                    currentSelector:function(){
+
+                        return this.index($(".mPS2id-highlight-first").length ? $(".mPS2id-highlight-first") : $(".mPS2id-highlight"));
+
+                    },
+
+                    input:{y:null,x:null},
+
+                    i:null,
+
+                    time:null
+
+                }).on("scrollSection",function(e,dlt,i){
+
+                    var d=$(this).data("mPS2idExtend"),
+
+                        sel=$(d.selector);
+
+                    if(!$("html,body").is(":animated")){
+
+                        if(!i) i=d.currentSelector.call(sel);
+
+                        if(!(i===0 && dlt>0) && !(i===sel.length-1 && dlt<0)) sel.eq(i-dlt).trigger("click.mPS2id");
+
+                    }
+
+                }).on("keydown",function(e){ //keyboard
+
+                    var code=e.keyCode ? e.keyCode : e.which,
+
+                        keys=$(this).data("mPS2id").layout==="horizontal" ? [37,39] : [38,40];
+
+                    if(code===keys[0] || code===keys[1]){
+
+                        if($($(this).data("mPS2idExtend").selector).length) e.preventDefault();
+
+                        $(this).trigger("scrollSection",(code===keys[0] ? 1 : -1));
+
+                    }
+
+                }).on("pointerdown touchstart",function(e){ //touch (optional)
+
+                    var o=e.originalEvent,
+
+                        d=$(this).data("mPS2idExtend");
+
+                    if(o.pointerType==="touch" || e.type==="touchstart"){
+
+                        var y=o.screenY || o.changedTouches[0].screenY;
+
+                        d.input.y=y;
+
+                        if($(this).data("mPS2id").layout==="horizontal"){
+
+                            var x=o.screenX || o.changedTouches[0].screenX;
+
+                            d.input.x=x;
+
+                        }
+
+                        d.time=o.timeStamp;
+
+                        d.i=d.currentSelector.call($(d.selector));
+
+                    }
+
+                }).on("touchmove",function(e){
+
+                    if($("html,body").is(":animated")) e.preventDefault();
+
+                }).on("pointerup touchend",function(e){
+
+                    var o=e.originalEvent;
+
+                    if(o.pointerType==="touch" || e.type==="touchend"){
+
+                        var y=o.screenY || o.changedTouches[0].screenY,
+
+                            d=$(this).data("mPS2idExtend"),
+
+                            diff=d.input.y-y,
+
+                            time=o.timeStamp-d.time,
+
+                            i=d.currentSelector.call($(d.selector));
+
+                        if($(this).data("mPS2id").layout==="horizontal"){
+
+                            var x=o.screenX || o.changedTouches[0].screenX,
+
+                                diff=d.input.x-x;
+
+                        }
+
+                        if(Math.abs(diff)<2) return;
+
+                        var _switch=function(){
+
+                                return time<200 && i===d.i;
+
+                            };
+
+                        $(this).trigger("scrollSection",[(diff>0 && _switch() ? -1 : diff<0 && _switch() ? 1 : 0),(_switch() ? d.i : i)]);
+
+                    }
+
+                });
+
+                //mousewheel (https://github.com/jquery/jquery/issues/2871)
+                var supportsWheel=false;
+                function wheel(e){
+                    if (e.type == "wheel") supportsWheel = true;
+                    else if (supportsWheel) return;
+                    if($($(document).data("mPS2idExtend").selector).length) e.preventDefault();
+                    $(document).trigger("scrollSection",((e.detail<0 || e.wheelDelta>0 || e.deltaY < 0 || e.deltaX < 0) ? 1 : -1));
+                };
+                document.addEventListener('wheel', wheel, {passive: false}, false);
+                document.addEventListener('mousewheel', wheel, {passive: false}, false);
+                document.addEventListener('DOMMouseScroll', wheel, {passive: false}, false);
+
+                //aside indicators
+
+                // $("body").append("<div id='sections-bullets' />").find($(document).data("mPS2idExtend").selector).each(function(){
+
+                //  $("#sections-bullets").append("<a href='"+$(this).attr("href")+"' class='section-bullet' rel='m_PageScroll2id'></a>");
+
+                // });
+
+                
+
+            });
+
+        })(jQuery);
+
+
+    </script>
+<script>
+    document.body.onmousedown = function() {
+        var target_id = document.getElementsByClassName("mPS2id-target")[0].id;
+        doCookieSetup("last_target",target_id);
+        var target_elem_parent = document.getElementById(target_id);
+        var project_id = target_elem_parent.id.split("section-")[1];
+        // TODO keypad re-setting
+            // get array from localstorage
+            var project_keypad_setting_list_array = [];
+            var ls_project_keypad_list_origin = localStorage.getItem("project_keypad_list");
+            var ls_project_keypad_list_array = [];
+            if (ls_project_keypad_list_origin && JSON.parse(ls_project_keypad_list_origin) && JSON.parse(ls_project_keypad_list_origin).array) {
+                ls_project_keypad_list_array = JSON.parse(ls_project_keypad_list_origin).array;
+            }else{
+                ls_project_keypad_list_array = [];
+            }
+
+            if (ls_project_keypad_list_array) {
+                var keypad_setting = ls_project_keypad_list_array.forEach(function(e){
+                    if (e.id == project_id) {
+                        var keypad_setting_query_string = e.keypad_setting;
+
+                        var url_string = "http://dummy?" + keypad_setting_query_string;
+                        let githubURL = new URL(url_string);
+                        let params = githubURL.searchParams;
+                        let params_string = params.toString();
+                        //console.log(params_string);
+
+                        //window.location = '/cgi-bin/gpio_restart.lua?'+params_string;
+			            var request = new XMLHttpRequest();
+			            request.open('GET', '/cgi-bin/gpio_restart.lua?'+params_string);
+			            request.send();
+
+                        top.postMessage("showMenuKeyRight","*");
+
+  //                       var id_from_hash = location.hash.substr(1);
+  // if (/^\d+$/.test(id_from_hash)) {
+  //   id.value = id_from_hash;
+  //   title.value = id_from_hash;
+
+                    }
+                });
+            }
+
+     };
+
+window.addEventListener('keydown', function(e) {
+
+  if(e.keyCode == 39 && e.target == document.body) { // press right key to call the packager
+    e.preventDefault();
+
+    var target_id = document.getElementsByClassName("mPS2id-target")[0].id;
+    //console.log(target_id);
+    var target_elem_parent = document.getElementById(target_id);
+    var target_elem_switch = target_elem_parent.querySelector("div#packagerSwitch");
+    var project_id = target_elem_parent.id.split("section-")[1];
+    var project_title = target_elem_parent.getElementsByClassName("title")[0].innerText;
+    var project_owner = target_elem_parent.getElementsByClassName("owner")[0].innerText;
+    // read list from localStorage
+    var ls_project_list_origin = localStorage.getItem("project_list");
+    var ls_project_list = {};
+    if(ls_project_list_origin && JSON.parse(ls_project_list_origin) && JSON.parse(ls_project_list_origin).array) {
+        ls_project_list = JSON.parse(ls_project_list_origin);
+    }else{
+        ls_project_list = {"array":[]};
+    }
+    // console.log(target_elem);
+    if(target_elem_switch) {
+        if(target_elem_switch.hidden == true) {
+            target_elem_switch.hidden = false;
+            // /htmlifier-offline.html#project_id
+            // querySelector("img#menu_element")
+
+            // save the thumbnail image
+            var url_pic = encodeURI(target_elem_parent.querySelector("img#menu_element").src);
+            var request = new XMLHttpRequest();
+            request.open('GET', '/cgi-bin/save_pic.lua?' + url_pic);
+            request.send();
+
+            // get list array from cookie
+            // var project_list_text = getCookie("project_list");
+            // var project_list = {};
+            // if (project_list_text != null) {
+            //     project_list = JSON.parse(decodeURIComponent(project_list_text.replace(/%u/g, '%25u')));
+            // }
+            project_list = ls_project_list;
+            var this_project = {
+               "id" : project_id,
+               "title" : project_title,
+               "owner" : project_owner
+            };
+            // if(project_list["array"] === undefined){
+            //     project_list = {"array":[]};
+            // }
+            if(project_list["array"].findIndex(obj => obj.id==project_id) == -1){
+              // insert new project data
+              project_list["array"].push(this_project);
+              //doCookieSetup("project_list",JSON.stringify(project_list));
+              localStorage.setItem("project_list",JSON.stringify(project_list));
+            }
+            //console.log(project_list);
+
+            // target_elem_parent.querySelector("a#projectLink").setAttribute ("href", "/htmlifier-offline.html?v="+Date.now()+"#" + project_id);
+
+            // keep the last hash
+            var target_id = document.getElementsByClassName("mPS2id-target")[0].id;
+            doCookieSetup("last_target",target_id);
+            // goto download
+            window.location.href="/htmlifier-offline.html?v="+Date.now()+"#" + project_id;
+        }else{
+            target_elem_switch.hidden = true;
+            if(ls_project_list && ls_project_list["array"]) {
+                // remove data
+                if (ls_project_list["array"].findIndex(obj => obj.id==project_id) != -1) {
+                    ls_project_list["array"].splice(ls_project_list["array"].findIndex(obj => obj.id==project_id),1);
+                    localStorage.setItem("project_list",JSON.stringify(ls_project_list));
+                }
+            }
+            // "https://scratch.mit.edu/projects/"+project_id+"/embed"
+            // target_elem_parent.querySelector("a#projectLink").setAttribute ("href", "https://scratch.mit.edu/projects/"+project_id+"/embed");
+        }
+    }    
+  }
+  if(e.keyCode == 37 && e.target == document.body) { // left key
+    
+
+
+  }
+});
+</script>
+    <script>
+    $("body").css("overflow", "hidden");    
+
+    $(window).load(function() {
+        // Animate loader off screen
+        $(".se-pre-con").fadeOut("slow");;
+
+        var last_target = getCookie('last_target');
+        if (last_target) {
+            setTimeout(function(){window.location.hash='#'+last_target;window.location.href='#'+last_target;},1000);
+            //doCookieSetup("last_target","");
+        }
+        window.location.hash='#'+last_target;
+        window.location.href='#'+last_target;
+
+        var section0 = document.getElementById("section-0");
+        var section1 = document.getElementById("section-1");
+        if (section0) {
+            if (section0.getElementsByTagName("img")[0]) {
+                section0.getElementsByTagName("img")[0].src = "/Menu_note_left_01.png?"+Date.now();
+            }            
+            if (section0.getElementsByTagName("img")[1]) {
+                section0.getElementsByTagName("img")[1].src = "/Menu_key_left.png?"+Date.now();
+            }            
+            if (section0.getElementsByTagName("img")[2]) {
+                section0.getElementsByTagName("img")[2].src = "/settings_icon.png?"+Date.now();
+            }
+            if (section0.getElementsByTagName("a")[0]) {
+                section0.getElementsByTagName("a")[0].href = "/studio_settings.html?"+Date.now();
+            }
+        }
+        if (section1) {
+            if (section1.getElementsByTagName("img")[0]) {
+                section1.getElementsByTagName("img")[0].src = "/Menu_note_left_02.png?"+Date.now();
+            }            
+            if (section1.getElementsByTagName("img")[1]) {
+                section1.getElementsByTagName("img")[1].src = "/Menu_key_left.png?"+Date.now();
+            }            
+            if (section1.getElementsByTagName("img")[2]) {
+                section1.getElementsByTagName("img")[2].src = "/wifi_icon.png?"+Date.now();
+            }
+            if (section1.getElementsByTagName("a")[0]) {
+                section1.getElementsByTagName("a")[0].href = "/wifi_settings.html?"+Date.now();
+            }
+        }
+    });
+    $(window).ready(function() {
+
+    });
+    function loading_animate() {
+        document.getElementById("se-pre-con").style.display = "block";
+    }
+
+    
+    </script>
+
+
+</body>
+
+</html>
