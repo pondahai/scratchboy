@@ -65,8 +65,7 @@ sudo poweroff
 | 文件 | 內容 |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | 系統架構：開機流程、顯示、聲音、按鍵、網頁後端 |
-| [DEVLOG.md](DEVLOG.md) | 2026 年的修復記錄與未解決的問題 |
-| [readme.txt](readme.txt) | 2019 到 2021 年的原始開發記錄 |
+| [DEVLOG.md](DEVLOG.md) | 開發日誌：2026 年的修復，以及 2019 到 2021 年的原始記錄 |
 | [Scratchboy_Install_Note.md](Scratchboy_Install_Note.md) | 安裝筆記與疑難排解 |
 | [firmware/32u4](firmware/32u4/README.md) | 32U4 韌體說明 |
 | [production.txt](production.txt) | 組裝注意事項 |
