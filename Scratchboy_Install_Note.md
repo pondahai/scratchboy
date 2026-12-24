@@ -240,3 +240,7 @@ Scratchboy 並未使用肥重的 PIXEL 桌面，而是採用了**極簡化 Kiosk
 *   **解法**：`sudo raspi-config nonint do_glamor 0` 後重開機 (`install.sh` 已包含)。要還原則執行 `sudo raspi-config nonint do_glamor 1`。
 *   **檢查**：`~/.local/share/xorg/Xorg.0.log` 應出現 `glamor initialized`，且沒有 `swrast`。
 *   **注意**：軟體重開機後，32U4 可能又佔住 LCD (`STILL BUSY`)；請關機、斷電再開。
+
+### K. 【實戰踩坑】音量調整沒有作用 (2026-12-24)
+*   **原因**：PulseAudio 直接開啟音效卡，繞過 `/etc/asound.conf` 的 softvol (`PCM`)。
+*   **解法**：停用 PulseAudio (`install.sh` 已包含)，重開機後生效。

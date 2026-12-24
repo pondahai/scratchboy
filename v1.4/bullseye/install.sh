@@ -60,6 +60,13 @@ rm -f "$ROOT/etc/systemd/system/multi-user.target.wants/glamor-test.service" \
 # 關閉閒置 10 分鐘自動關螢幕，並關掉 fkms 不支援的翻頁功能
 install -m 644 "$SRC/etc/X11/xorg.conf" "$ROOT/etc/X11/xorg.conf"
 
+# 音量鍵調的是 /etc/asound.conf 的 softvol (PCM)；PulseAudio 會直接開 hw:0 繞過它，所以停用
+mkdir -p "$ROOT/etc/systemd/user" "$ROOT/etc/pulse/client.conf.d"
+ln -sf /dev/null "$ROOT/etc/systemd/user/pulseaudio.service"
+ln -sf /dev/null "$ROOT/etc/systemd/user/pulseaudio.socket"
+printf '# ScratchBoy: audio goes straight to ALSA so the volume buttons work\nautospawn = no\n' \
+    > "$ROOT/etc/pulse/client.conf.d/scratchboy.conf"
+
 echo "5/5 開機設定"
 backup "$CONFIG"
 sed -i '/^# >>> scratchboy/,/^# <<< scratchboy/d' "$CONFIG"
