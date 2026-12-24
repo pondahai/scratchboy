@@ -1,10 +1,11 @@
+import os
 import paramiko
 import time
 import sys
 
 hostname = '192.168.0.22'
 username = 'pi'
-password = 'raspberry'
+password = os.environ['SB_PASSWORD']
 
 print(f"[*] 正在連線至 {hostname} 準備編譯 LCD 驅動...")
 ssh = paramiko.SSHClient()

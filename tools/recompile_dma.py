@@ -1,10 +1,11 @@
+import os
 import paramiko
 import time
 import sys
 
 hostname = '192.168.0.22'
 username = 'pi'
-password = 'raspberry'
+password = os.environ['SB_PASSWORD']
 
 print(f"[*] Recompiling fbcp with different DMA channels to avoid collision...")
 ssh = paramiko.SSHClient()

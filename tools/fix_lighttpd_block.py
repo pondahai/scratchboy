@@ -3,7 +3,7 @@ import os
 
 hostname = '192.168.0.22'
 username = 'pi'
-password = 'raspberry'
+password = os.environ['SB_PASSWORD']
 local_file = r'C:\\Users\\Dell\\Dropbox\\scratchboy\\v1.4\\root\\etc\\lighttpd.conf'
 
 with open(local_file, 'r', encoding='utf-8') as f:

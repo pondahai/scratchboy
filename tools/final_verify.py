@@ -1,8 +1,9 @@
+import os
 import paramiko
 
 hostname = '192.168.0.22'
 username = 'pi'
-password = 'raspberry'
+password = os.environ['SB_PASSWORD']
 
 def check():
     ssh = paramiko.SSHClient()

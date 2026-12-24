@@ -1,9 +1,10 @@
+import os
 import paramiko
 import sys
 
 hostname = '192.168.0.22'
 username = 'pi'
-password = 'raspberry'
+password = os.environ['SB_PASSWORD']
 
 def run_command(client, command):
     stdin, stdout, stderr = client.exec_command(command)

@@ -6,7 +6,7 @@ import time
 # --- 配置資訊 ---
 HOSTNAME = '192.168.0.22'
 USERNAME = 'pi'
-PASSWORD = 'raspberry'
+PASSWORD = os.environ['SB_PASSWORD']
 LOCAL_ROOT = r'C:\Users\Dell\Dropbox\scratchboy\v1.4\root'
 
 # --- 遠端指令清單 ---
