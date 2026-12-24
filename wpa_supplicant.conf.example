@@ -1,0 +1,9 @@
+# 複製成 wpa_supplicant.conf 再填入自己的設定；真檔已列入 .gitignore，不要提交。
+ctrl_interface=/var/run/wpa_supplicant
+update_config=1
+country=TW
+
+network={
+  ssid="你的WiFi名稱"
+  psk="你的WiFi密碼"
+}
