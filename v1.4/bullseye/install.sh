@@ -67,6 +67,12 @@ ln -sf /dev/null "$ROOT/etc/systemd/user/pulseaudio.socket"
 printf '# ScratchBoy: audio goes straight to ALSA so the volume buttons work\nautospawn = no\n' \
     > "$ROOT/etc/pulse/client.conf.d/scratchboy.conf"
 
+# 大型遊戲：壓縮記憶體當交換空間，並關掉用不到的無障礙功能
+install -m 644 "$SRC/etc/systemd/system/scratchboy-zram.service" "$ROOT/etc/systemd/system/scratchboy-zram.service"
+mkdir -p "$ROOT/etc/systemd/system/multi-user.target.wants"
+ln -sf /etc/systemd/system/scratchboy-zram.service "$ROOT/etc/systemd/system/multi-user.target.wants/scratchboy-zram.service"
+install -D -m 644 "$SRC/etc/chromium.d/zz-scratchboy" "$ROOT/etc/chromium.d/zz-scratchboy"
+
 echo "5/5 開機設定"
 backup "$CONFIG"
 sed -i '/^# >>> scratchboy/,/^# <<< scratchboy/d' "$CONFIG"

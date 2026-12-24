@@ -1,0 +1,3 @@
+# Raspberry Pi OS 預設強制開啟無障礙功能，會多耗記憶體和 CPU，掌機用不到
+CHROMIUM_FLAGS="$(echo "$CHROMIUM_FLAGS" | sed 's/--force-renderer-accessibility//')"
+export CHROMIUM_FLAGS

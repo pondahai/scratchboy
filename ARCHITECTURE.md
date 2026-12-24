@@ -50,6 +50,23 @@
 - 音量選單每次調 10%，由 `volume.lua` 執行 `amixer -c 0 set PCM`。數值存在 cookie，網頁載入時會重新套用。
 - 這張音效卡沒有硬體音量，所以聲音一定要經過 softvol。**PulseAudio 必須停用**：它會直接開啟 `hw:0`，讓音量鍵失效。
 
+## 記憶體
+
+樹莓派 3B+ 只有 1 GB，瀏覽器很容易用完。`scratchboy-zram.service` 提供 768 MB 的壓縮交換空間 (zram)，
+`/etc/chromium.d/zz-scratchboy` 關掉系統預設開啟的無障礙功能以節省資源。
+Scratch 會在載入時把所有聲音解壓縮到記憶體，所以聲音總長度比檔案大小更能預測遊戲跑不跑得動。
+
+## 模擬器 (RetroPie)
+
+目前的系統沒有安裝模擬器，repo 只保留設定：
+
+| 路徑 | 內容 |
+|---|---|
+| `v1.4/root/home/pi/.emulationstation/` | EmulationStation 的按鍵與介面設定 |
+| `v1.4/root/home/pi/retro_gpio.conf` | 模擬器用的按鍵表 |
+| `v1.4/root/var/www/html/retro`、`cgi-bin/*_roms.lua`、`DragAndDropFileUploading.lua` | 管理 ROM 的網頁與後端 |
+| `v1.1/root/opt/retropie/configs/` | 舊版的 RetroArch 與 AdvanceMAME 設定，v1.4 沒有對應檔案 |
+
 ## 按鍵
 
 `gpiokey1x10.py` 把 10 個 GPIO 按鍵轉成鍵盤事件。按鍵表在 `/tmp/gpio_key_mapping.conf`，
