@@ -233,7 +233,7 @@ Scratchboy 並未使用肥重的 PIXEL 桌面，而是採用了**極簡化 Kiosk
 *   **解法**：`cmdline.txt` 要有 `console=serial0,115200`，而且**不能有 `quiet`**；`config.txt` 要有 `dtoverlay=disable-bt`。改完必須**完全斷電**再開，因為軟體重開機不會重啟 32U4。
 *   **檢查**：`journalctl -b -u fbcp` 應出現 `LCD bus quiet`；若出現 `STILL BUSY` 表示 32U4 沒有放手。
 *   **正確設定**：見 `v1.4/bullseye/build_fbcp.sh` (不反相、旋轉 180 度、SPI 除數 11、原廠顏色換算)。
-*   **32U4 原始碼**：在 Arduino 資料夾的 `scratchboy_32u4` 與 `scratchboy_32u4_v1_5`，不在本 repo。
+*   **32U4 原始碼**：在 `firmware/32u4`，說明見該資料夾的 README。
 
 ### J. 【實戰踩坑】遊戲很慢、畫面幾乎不動 (2026-12-24)
 *   **原因**：Raspberry Pi OS 的 `glamor-test` 服務會在 Pi 3 上自動關閉 X 的 3D 加速，Chromium 只能用 CPU 繪圖 (`swrast`)。
