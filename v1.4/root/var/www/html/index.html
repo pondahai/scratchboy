@@ -2,6 +2,13 @@
 <head>
   <meta charset="utf-8" />
   <style>
+    /* 讓遊戲畫面從最上方開始填滿，不留白邊 */
+    body { margin: 0; }
+    #foo { display: block; border: 0; }
+    /* gpiokey1x10.py 的選單鍵會在畫面最上緣 (y=0) 按右鍵，要由這一頁接到，
+       所以最上面留一條透明感應區蓋住 iframe，不可拿掉 */
+    #menu_hotspot { position: absolute; top: 0; left: 0; width: 100%; height: 4px; z-index: 1; }
+
     input
     {
         font-size:25px;
@@ -135,12 +142,13 @@
 
   <!-- <div class="se-pre-con"></div> -->
 
-  <div id="wifi_status" style="background-color: rgba(0,0,0,.3); top: 43px; left: 465px;position: relative;height:40px;width:150px" >
+  <div id="wifi_status" style="background-color: rgba(0,0,0,.3); top: 3px; left: 465px;position: absolute;height:40px;width:150px" >
     <img id="wifi_icon_header" src="/cgi-bin/4.png" style="height:20px;top:10px;position: absolute;display:none"/>
     <div id="ssid" style="top:0px;left:28px;position: absolute;display:none;"></div>
     <div id="ipaddr" style="top:18px;left:28px;position: absolute;display:none;"></div>
   </div>
 
+  <div id="menu_hotspot"></div>
   <iframe height="100%" width="100%" src="/scratchboy.html?v=" id="foo" style=""></iframe>
   <!-- <div id="loadingMessage">Loading...</div> -->
 

@@ -226,3 +226,17 @@ Scratchboy 並未使用肥重的 PIXEL 桌面，而是採用了**極簡化 Kiosk
 1.  **螢幕驅動**: 您的 Pi 目前是接 HDMI 還是像原始設計一樣接 SPI 小螢幕？如果是 SPI，我們需要編譯 `fbcp-ili9341`。
 2.  **網頁資源**: `root/var/www/` 下是否有完整的 HTML/JS 資源？
 3.  **音效硬體**: `logo-sound.service` 會用到音效，需確認 Pi 的音源輸出（HDMI 或 3.5mm）。
+
+### I. 【實戰踩坑】LCD 鏡像、反色、花屏或全黑 (2026-12-24)
+*   **LCD 全黑**：`fbcp` 編譯時不可把 `DMA_RX_CHANNEL` 設成 7 以上，否則一啟動就退出。用預設值即可。
+*   **方向、顏色每次不同，或花屏**：32U4 還在畫 LCD，與樹莓派互搶 SPI。32U4 開機後約 8 秒內要從序列埠收到 100 個字，否則會判定樹莓派沒裝並一直畫問號。
+*   **解法**：`cmdline.txt` 要有 `console=serial0,115200`，而且**不能有 `quiet`**；`config.txt` 要有 `dtoverlay=disable-bt`。改完必須**完全斷電**再開，因為軟體重開機不會重啟 32U4。
+*   **檢查**：`journalctl -b -u fbcp` 應出現 `LCD bus quiet`；若出現 `STILL BUSY` 表示 32U4 沒有放手。
+*   **正確設定**：見 `v1.4/bullseye/build_fbcp.sh` (不反相、旋轉 180 度、SPI 除數 11、原廠顏色換算)。
+*   **32U4 原始碼**：在 Arduino 資料夾的 `scratchboy_32u4` 與 `scratchboy_32u4_v1_5`，不在本 repo。
+
+### J. 【實戰踩坑】遊戲很慢、畫面幾乎不動 (2026-12-24)
+*   **原因**：Raspberry Pi OS 的 `glamor-test` 服務會在 Pi 3 上自動關閉 X 的 3D 加速，Chromium 只能用 CPU 繪圖 (`swrast`)。
+*   **解法**：`sudo raspi-config nonint do_glamor 0` 後重開機 (`install.sh` 已包含)。要還原則執行 `sudo raspi-config nonint do_glamor 1`。
+*   **檢查**：`~/.local/share/xorg/Xorg.0.log` 應出現 `glamor initialized`，且沒有 `swrast`。
+*   **注意**：軟體重開機後，32U4 可能又佔住 LCD (`STILL BUSY`)；請關機、斷電再開。

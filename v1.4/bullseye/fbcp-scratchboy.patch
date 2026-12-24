@@ -1,0 +1,86 @@
+diff --git a/config.h b/config.h
+index 75b802b..dc30b19 100644
+--- a/config.h
++++ b/config.h
+@@ -25,7 +25,7 @@
+ // times when there is no work to do, rather than sleeping to reduce power usage. The only expected
+ // effect of this is that CPU usage shoots to 200%, while display update FPS is the same. Present
+ // here to allow toggling to debug this assumption.
+-// #define NO_THROTTLING
++#define NO_THROTTLING
+ 
+ // If defined, display updates are synced to the vsync signal provided by the VideoCore GPU. That seems
+ // to occur quite precisely at 60 Hz. Testing on PAL NES games that run at 50Hz, this will not work well,
+@@ -33,7 +33,7 @@
+ // output new frames at this vsync-detached interval, so there's a 50 Hz vs 60 Hz mismatch that results
+ // in visible microstuttering. Still, providing this as an option, this might be good for content that
+ // is known to run at native 60Hz.
+-// #define USE_GPU_VSYNC
++#define USE_GPU_VSYNC
+ 
+ // Always enable GPU VSync on the Pi Zero. Even though it is suboptimal and can cause stuttering, it saves battery.
+ #if defined(SINGLE_CORE_BOARD)
+@@ -91,7 +91,7 @@
+ 
+ // If defined, DMA usage is foremost used to save power consumption and CPU usage. If not defined,
+ // DMA usage is tailored towards maximum performance.
+-// #define ALL_TASKS_SHOULD_DMA
++#define ALL_TASKS_SHOULD_DMA
+ 
+ // If defined, screen updates are performed in strictly one update rectangle per frame.
+ // This reduces CPU consumption at the expense of sending more pixels. You can try enabling this
+@@ -196,20 +196,20 @@
+ // #define USE_DMA_TRANSFERS
+ 
+ // If defined, enables code to manage the backlight.
+-// #define BACKLIGHT_CONTROL
++#define BACKLIGHT_CONTROL
+ 
+ #if defined(BACKLIGHT_CONTROL)
+ 
+ // If enabled, reads keyboard for input events to detect when the system has gone inactive and backlight
+ // can be turned off
+-#define BACKLIGHT_CONTROL_FROM_KEYBOARD
++//#define BACKLIGHT_CONTROL_FROM_KEYBOARD
+ 
+ // This device file is used to capture keyboard input. This may be "/dev/input/event0" or something else
+ // on some Pis
+-#define KEYBOARD_INPUT_FILE "/dev/input/event1"
++//#define KEYBOARD_INPUT_FILE "/dev/input/event1"
+ 
+ // If enabled, the display backlight will be turned off after this many usecs of no activity on screen.
+-#define TURN_DISPLAY_OFF_AFTER_USECS_OF_INACTIVITY (1 * 60 * 1000000)
++//#define TURN_DISPLAY_OFF_AFTER_USECS_OF_INACTIVITY (1 * 60 * 1000000)
+ 
+ #endif
+ 
+diff --git a/ili9486.cpp b/ili9486.cpp
+index 5c52a72..911cc2a 100644
+--- a/ili9486.cpp
++++ b/ili9486.cpp
+@@ -60,10 +60,10 @@ void InitILI9486()
+     SPI_TRANSFER(0xC2/*Power Control 3*/, 0x00, 0x33);
+     SPI_TRANSFER(0xC5/*VCOM Control*/, 0x00, 0x00, 0x00, 0x36);
+ #else
+-    SPI_TRANSFER(0xC0/*Power Control 1*/, 0x09, 0x09);
+-    SPI_TRANSFER(0xC1/*Power Control 2*/, 0x41, 0x00);
+-    SPI_TRANSFER(0xC2/*Power Control 3*/, 0x33);
+-    SPI_TRANSFER(0xC5/*VCOM Control*/, 0x00, 0x36);
++    // ILI9488 values (this panel is an ILI9488, not an ILI9486L), same as the 32U4 firmware's library
++    SPI_TRANSFER(0xC0/*Power Control 1*/, 0x17, 0x15);
++    SPI_TRANSFER(0xC1/*Power Control 2*/, 0x41);
++    SPI_TRANSFER(0xC5/*VCOM Control*/, 0x00, 0x12, 0x80);
+ #endif
+ 
+ #define MADCTL_BGR_PIXEL_ORDER (1<<3)
+@@ -90,8 +90,8 @@ void InitILI9486()
+     SPI_TRANSFER(0xB6/*Display Function Control*/, 0, 0, 0, /*ISC=2*/2, 0, /*Display Height h=*/59); // Actual display height = (h+1)*8 so (59+1)*8=480
+ #else
+     SPI_TRANSFER(0x36/*MADCTL: Memory Access Control*/, madctl);
+-    SPI_TRANSFER(0xE0/*Positive Gamma Control*/, 0x00, 0x2C, 0x2C, 0x0B, 0x0C, 0x04, 0x4C, 0x64, 0x36, 0x03, 0x0E, 0x01, 0x10, 0x01, 0x00);
+-    SPI_TRANSFER(0xE1/*Negative Gamma Control*/, 0x0F, 0x37, 0x37, 0x0C, 0x0F, 0x05, 0x50, 0x32, 0x36, 0x04, 0x0B, 0x00, 0x19, 0x14, 0x0F);
++    SPI_TRANSFER(0xE0/*Positive Gamma Control*/, 0x00, 0x03, 0x09, 0x08, 0x16, 0x0A, 0x3F, 0x78, 0x4C, 0x09, 0x0A, 0x08, 0x16, 0x1A, 0x0F);
++    SPI_TRANSFER(0xE1/*Negative Gamma Control*/, 0x00, 0x16, 0x19, 0x03, 0x0F, 0x05, 0x32, 0x45, 0x46, 0x04, 0x0E, 0x0D, 0x35, 0x37, 0x0F);
+     SPI_TRANSFER(0xB6/*Display Function Control*/, 0, /*ISC=2*/2, /*Display Height h=*/59); // Actual display height = (h+1)*8 so (59+1)*8=480
+ #endif
+     SPI_TRANSFER(0x11/*Sleep OUT*/);

@@ -28,7 +28,7 @@ pagetop = [[
 print (pagetop)
 
 if params["set"] ~= ""  and params["set"] ~= nil then
-        dymmy = os.execute("sudo /usr/bin/amixer set PCM " .. echo["set"])
+        dymmy = os.execute("sudo /usr/bin/amixer -c 0 set PCM " .. echo["set"])
 else
         print ""
 end

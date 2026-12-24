@@ -269,7 +269,7 @@ $('#digit9').updown({
 
 window.onload = function() {
   // console.log("window loaded")
-  var studio_id = getCookie("studio_id");
+  var studio_id = getCookie("studio_id") || "";
   document.getElementById("digit1").value = studio_id.charAt(0);
   document.getElementById("digit2").value = studio_id.charAt(1);
   document.getElementById("digit3").value = studio_id.charAt(2);

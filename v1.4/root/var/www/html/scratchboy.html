@@ -362,8 +362,8 @@
                         var owner = project_list_array[key].owner;
                         var span_title = document.createElement('span');
                         var span_owner = document.createElement('span');
-                        span_title.innerHTML = title;
-                        span_owner.innerHTML = owner;
+                        span_title.textContent = title;
+                        span_owner.textContent = owner;
                         //console.log(project_list["array"][key]);
                         //console.log("key:" + key);
                         //console.log("project_list_array:" + project_list_array.length);
@@ -475,27 +475,28 @@
     var xhr = new XMLHttpRequest();
     var studio_id = getCookie("studio_id");
     if (studio_id != null) {
-    xhr.open('GET', 'https://scratch.mit.edu/site-api/projects/in/'+studio_id+'/1/');
-    xhr.responseType = 'blob';
+    // Scratch 舊的清單介面已停用，改由本機後端代抓
+    xhr.open('GET', '/cgi-bin/scratch_api.py?studio='+studio_id.replace(/[^0-9]/g, ''));
+    xhr.responseType = 'json';
     xhr.onerror = function(e) {
       // console.log("error");
       BuildLocalProjectList();
     };
-    xhr.onloadend = function(e) {
-        if(xhr.status == 404) {
-      //   console.log("404");
-      
-            BuildLocalProjectList();
-        }
-    };
     xhr.onload = function(e) {
-            if (this.status === 200) {
-                var blob = this.response;
-                var reader = new FileReader();
-                reader.onload = function() {
-                    //
-                    html = reader.result;
-                    result_div.innerHTML=html;
+            if (this.status === 200 && this.response) {
+                    // 組成跟舊介面相同的結構，後面的程式就不用改
+                    this.response.forEach(function(p) {
+                        var item = document.createElement('div');
+                        item.className = "project";
+                        item.setAttribute("data-id", p.id);
+                        ["title", "owner"].forEach(function(name) {
+                            var span = document.createElement('span');
+                            span.className = name;
+                            span.textContent = p[name];
+                            item.appendChild(span);
+                        });
+                        result_div.appendChild(item);
+                    });
                     var projects = result_div.getElementsByClassName("project");
                     var ul = document.getElementById('list');
                     // read list from cookie
@@ -672,8 +673,6 @@
             //          console.log(data.getAttributeNode("data-id").value);
         //              console.log(data.)
                     // });
-                };
-                reader.readAsText(blob);
             }else{
                 // response status is not 200
                 BuildLocalProjectList();
@@ -681,6 +680,10 @@
             }
         };
     xhr.send();
+}else{
+    // 還沒設定工作室編號時，仍列出已下載的遊戲
+    // (要等整頁讀完，清單用到的 loading_animate 在後面才定義)
+    document.addEventListener('DOMContentLoaded', BuildLocalProjectList);
 }
     </script>
 

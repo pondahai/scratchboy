@@ -20,9 +20,9 @@ set_str_unquote = ""
 if set_str is not None:
   set_str_unquote = urllib.parse.unquote(set_str)
   
-  #amixer set PCM 5%+
+  #amixer -c 0 set PCM 5%+
 
-  command1 = "sudo /usr/bin/amixer set PCM " + set_str_unquote
+  command1 = "sudo /usr/bin/amixer -c 0 set PCM " + set_str_unquote
   p1 = subprocess.Popen(command1, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, close_fds=True, shell=True)
   p1.wait()
   #subprocess.run(command1, shell=True)

@@ -14,12 +14,9 @@ const collecteyData = {assets: {}};
  * @returns {string} a URL to download a project file.
  */
 const getProjectUrl = function (asset) {
-    const assetIdParts = asset.assetId.split('.');
-    const assetUrlParts = ['https://projects.scratch.mit.edu/', assetIdParts[0]];
-    if (assetIdParts[1]) {
-        assetUrlParts.push(assetIdParts[1]);
-    }
-    return collecteyData.projectJSON = assetUrlParts.join('');
+    // 下載專案現在需要 token，由本機後端代抓 (要用完整網址，worker 不支援相對路徑)
+    return collecteyData.projectJSON =
+        location.origin + '/cgi-bin/scratch_api.py?project=' + asset.assetId.split('.')[0];
 };
 
 /**
